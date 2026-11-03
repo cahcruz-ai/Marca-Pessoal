@@ -1,6 +1,8 @@
 # Cah Cruz — Brand Book · Etapa 1: Definição do Sistema
 
-**Versão 0.1 · Protótipo de direção · Novembro 2026 · Status: EM VALIDAÇÃO**
+**Versão 0.2 · Protótipo de direção · Novembro 2026 · Status: EM VALIDAÇÃO**
+
+> **v0.2:** a paleta foi substituída pela direção **Governo Vivo**, com o azul do ebook de referência, a pedido da Cah. A paleta v0.1 (petróleo/bordô) foi descartada.
 
 > Tudo neste documento é **proposta de direção**. Nada aqui está aprovado até a validação explícita da Cah Cruz.
 
@@ -11,7 +13,7 @@
 | Insumo | Situação |
 |---|---|
 | Briefing estratégico (prompt mestre) | Analisado integralmente |
-| Referências visuais (Contima, Pinterest, Behance) | **Não foram fornecidas.** Nenhuma referência externa foi analisada; as decisões abaixo partem apenas do briefing. |
+| Referências visuais | **v0.2:** recebidos (1) o estudo "Direções cromáticas" com 24 pins, (2) a foto de um ebook de capa azul, (3) um vídeo de um planner azul-profundo com páginas vinho e listras rosa, (4) uma tela do Cah Cruz OS. Usados como **inspiração** para a paleta; nenhum layout foi copiado. |
 | Logotipo, cores ou fontes já aprovados | **Não existem no repositório.** Tudo é proposta nova. |
 | Fotografias reais de Cah | **Não há nenhuma.** As páginas usam espaços reservados e estudos de composição desenhados, sinalizados como tal. |
 | Dados biográficos | Não fornecidos. Nenhum fato biográfico foi inventado. |
@@ -43,37 +45,44 @@ Três linguagens formam **um único sistema**, cada uma com uma função fixa:
 
 ---
 
-## 2. Paleta cromática (proposta pendente de validação)
+## 2. Paleta cromática v0.2: "Governo Vivo" com o azul do ebook (proposta em validação)
 
-| Nome proposto | HEX | RGB | CMYK referencial* | Função semântica | Hierarquia |
+**Pedido da Cah:** usar a direção Governo Vivo, mas trocando o azul pelo azul da capa do ebook.
+
+**Interpretação:** a direção original tinha dois azuis, Azul governo `#1F3A68` e Cobalto `#325FA2`. O azul do ebook (amostra da foto: `#13376B`, mediana de 6.558 px da capa) ficou entre os dois. Por isso substituí **os dois** por um único azul, e a paleta ganhou foco.
+
+**Ajuste no azul:** a proposta oficial é `#183F7C`, um pouco mais luminosa que a amostra, para compensar a sombra da fotografia. A cor final deve ser conferida contra o objeto impresso.
+
+| Nome | HEX | RGB | CMYK referencial* | Função | Área |
 |---|---|---|---|---|---|
-| **Petróleo Estrutural** | `#163A42` | 22 · 58 · 66 | ≈ 90 · 55 · 50 · 45 | estrutura, institucional, campos de autoridade | primária |
-| **Bordô Assinatura** | `#6A1F2C` | 106 · 31 · 44 | ≈ 30 · 95 · 70 · 45 | ênfase editorial, numeração de seção, assinatura | secundária, pontual |
-| **Creme Papel** | `#F1EADF` | 241 · 234 · 223 | ≈ 4 · 6 · 12 · 0 | base de leitura, materialidade | base |
-| **Carvão Grafite** | `#23262B` | 35 · 38 · 43 | ≈ 70 · 60 · 55 · 70 | tipografia, precisão, contraste | texto |
-| **Rosa Queimado** | `#B07063` | 176 · 112 · 99 | ≈ 20 · 58 · 55 · 8 | intervenção humana, detalhes | acento (≤ 5% da área) |
-| *Creme Sombra* (apoio) | `#DED3C3` | 222 · 211 · 195 | ≈ 10 · 13 · 22 · 0 | fios, divisórias, campos secundários | apoio |
+| **Vinho** | `#651B32` | 101 · 27 · 50 | ≈ 30 · 95 · 60 · 40 | assinatura, ênfase, ação principal | 8% |
+| **Azul Ebook** | `#183F7C` | 24 · 63 · 124 | ≈ 100 · 80 · 15 · 5 | sistema, estrutura, institucional | 25% |
+| **Creme** | `#F5F0E8` | 245 · 240 · 232 | ≈ 3 · 4 · 8 · 0 | campo, leitura, papel | 50% |
+| **Rosa antigo** | `#C98F9A` | 201 · 143 · 154 | ≈ 15 · 50 · 25 · 0 | humanidade, intervenção (sobre azul ou fundos escuros) | 5% |
+| **Tinta** | `#171216` | 23 · 18 · 22 | ≈ 70 · 70 · 60 · 85 | legibilidade, texto | 12% |
 
-\* **CMYK é uma estimativa.** A conversão oficial deve ser feita com perfil ICC **ISO Coated v2 (FOGRA39)** para papel couché, ou **PSO Uncoated (FOGRA47)** para papel não revestido, com **prova física de cor** antes de qualquer impressão. Os valores acima não substituem essa prova.
+**Tons derivados (funcionais):**
+- Azul noite `#0F2140`: interfaces e fundos profundos.
+- Rosa profundo `#A35F6C`: anotação manuscrita sobre o creme.
+- Creme sombra `#E4DCCF`: fios e divisórias.
 
-**Proporção de referência por área:** Creme 55 · Petróleo 25 · Carvão 12 · Bordô 5 · Rosa 3.
+\* O CMYK é estimado. A conversão oficial deve usar o perfil ICC **ISO Coated v2 (FOGRA39)** e passar por prova física.
 
 ### Contraste WCAG 2.1 (calculado)
 
-| Combinação | Razão | Uso permitido |
+| Combinação | Razão | Uso |
 |---|---|---|
-| Carvão sobre Creme | **12,70 : 1** | texto corrido (AAA) |
-| Creme sobre Petróleo | **10,23 : 1** | texto corrido (AAA) |
-| Bordô sobre Creme | **9,52 : 1** | texto e títulos (AAA) |
-| Petróleo sobre Creme Sombra | 8,27 : 1 | texto (AAA) |
-| Rosa Queimado sobre Creme | 3,29 : 1 | **só** texto grande (≥ 18 pt) e elementos gráficos (AA grande / 1.4.11) |
-| Rosa Queimado sobre Petróleo | 3,11 : 1 | **só** texto grande e elementos gráficos |
-| Bordô sobre Petróleo | 1,07 : 1 | **proibido para texto**; só justaposição tonal de campos |
-| Carvão sobre Petróleo | 1,24 : 1 | **proibido** |
+| Tinta sobre Creme | **16,32 : 1** | texto corrido (AAA) |
+| Creme sobre Vinho | **10,54 : 1** | chamadas, botão de ação principal (AAA) |
+| Creme sobre Azul | **9,07 : 1** | campos institucionais, capas (AAA) |
+| Rosa antigo sobre Azul | 3,86 : 1 | só notas manuscritas e títulos ≥ 18 pt |
+| Rosa profundo sobre Creme | 4,20 : 1 | anotações sobre papel (AA para texto grande) |
+| Rosa antigo sobre Creme | 2,35 : 1 | **proibido para texto**; só superfícies e fios |
+| Vinho sobre Azul | 1,16 : 1 | **proibido para texto**; só justaposição de campos |
 
-O tom do rosa foi ajustado (de `#B9786B` para `#B07063`) para passar de 3 : 1 sobre o creme. **Regra para interfaces (Cah Cruz OS):** o rosa nunca carrega informação sozinho. Estados de status sempre combinam cor com rótulo de texto.
+**Regra para o Cah Cruz OS:** a cor nunca é o único sinal de um status. Pendente, em análise e concluído também levam rótulo de texto.
 
----
+**Em aberto: dourado.** A tela atual do Cah Cruz OS e o planner do vídeo usam um dourado (ocre/metálico). A proposta é **não** incluí-lo na paleta de tela e usá-lo apenas como **acabamento físico** (hot stamping pontual). Aguarda decisão.
 
 ## 3. Sistema tipográfico (famílias reais e licenciadas)
 
@@ -140,8 +149,10 @@ Os quatro modelos de composição (abertura, conceitual, técnica e aplicação)
 
 ## 7. Decisões a validar (checklist para a Cah)
 
-- [ ] Direção geral da capa: petróleo e creme, nome monumental que atravessa os dois campos
-- [ ] Paleta e seus códigos HEX (§2)
+- [ ] Direção geral da capa: azul e creme, nome monumental que atravessa os dois campos
+- [x] Direção cromática: Governo Vivo com o azul do ebook (decidido pela Cah)
+- [ ] Conferir o azul `#183F7C` contra a peça impressa
+- [ ] Dourado: só acabamento físico, ou também nas telas?
 - [ ] Trio tipográfico Newsreader + IBM Plex + camada manual (§3)
 - [ ] Substituir Caveat pela sua caligrafia real (recomendado)
 - [ ] "Domínio Vivido" como nome de território (hoje marcado como hipótese)

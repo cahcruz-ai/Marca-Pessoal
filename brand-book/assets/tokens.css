@@ -5,14 +5,16 @@
 @import url('fonts/fonts.css');
 
 :root{
-  /* Paleta núcleo (proposta — pendente de validação) */
-  --petroleo:#163A42;      /* Petróleo Estrutural  — estrutura, institucional */
-  --bordo:#6A1F2C;         /* Bordô Assinatura     — ênfase editorial, assinatura */
-  --creme:#F1EADF;         /* Creme Papel          — base de leitura, materialidade */
-  --carvao:#23262B;        /* Carvão Grafite       — tipografia, precisão */
-  --rosa:#B07063;          /* Rosa Queimado        — intervenção humana */
-  /* Apoio */
-  --creme-sombra:#DED3C3;  /* fios, divisórias, campos secundários */
+  /* Paleta núcleo v0.2 — "Governo Vivo" com o azul do ebook (proposta em validação) */
+  --vinho:#651B32;         /* Vinho Assinatura  — assinatura, ênfase editorial */
+  --azul:#183F7C;          /* Azul Ebook        — sistema, estrutura, institucional */
+  --creme:#F5F0E8;         /* Creme Campo       — base de leitura, materialidade */
+  --rosa:#C98F9A;          /* Rosa Antigo       — humanidade, intervenção (sobre azul/escuros) */
+  --tinta:#171216;         /* Tinta             — legibilidade, texto */
+  /* Tons derivados (funcionais) */
+  --azul-noite:#0F2140;    /* interfaces, fundos profundos */
+  --rosa-profundo:#A35F6C; /* intervenção manual sobre creme (contraste 4,2:1) */
+  --creme-sombra:#E4DCCF;  /* fios, divisórias, campos secundários */
 
   /* Tipografia */
   --f-serif:'Newsreader', Georgia, serif;          /* A · Editorial */
@@ -45,11 +47,11 @@ body{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 /* Indicadores técnicos */
 .mono{ font-family:var(--f-mono); font-size:5.6pt; letter-spacing:.08em; text-transform:uppercase; line-height:1.45; }
 .caps{ font-family:var(--f-sans); font-weight:500; font-size:6.4pt; letter-spacing:.16em; text-transform:uppercase; }
-.hand{ font-family:var(--f-hand); font-weight:500; color:var(--rosa); line-height:1; }
+.hand{ font-family:var(--f-hand); font-weight:500; color:var(--rosa-profundo); line-height:1; }
 
 /* Grid de depuração (?grid) */
 .gridview .page::after{
   content:""; position:absolute; inset:var(--m-top) var(--m-x) var(--m-bot) var(--m-x);
-  background:repeating-linear-gradient(90deg, rgba(176,112,99,.16) 0 var(--col), transparent var(--col) calc(var(--col) + var(--gut)));
+  background:repeating-linear-gradient(90deg, rgba(163,95,108,.16) 0 var(--col), transparent var(--col) calc(var(--col) + var(--gut)));
   pointer-events:none; z-index:99;
 }
