@@ -1,0 +1,55 @@
+/* ==========================================================
+   CAH CRUZ — TOKENS DO SISTEMA (v0.1 · proposta em validação)
+   Unidades físicas: página A4 horizontal 297 × 210 mm.
+   ========================================================== */
+@import url('fonts/fonts.css');
+
+:root{
+  /* Paleta núcleo (proposta — pendente de validação) */
+  --petroleo:#163A42;      /* Petróleo Estrutural  — estrutura, institucional */
+  --bordo:#6A1F2C;         /* Bordô Assinatura     — ênfase editorial, assinatura */
+  --creme:#F1EADF;         /* Creme Papel          — base de leitura, materialidade */
+  --carvao:#23262B;        /* Carvão Grafite       — tipografia, precisão */
+  --rosa:#B07063;          /* Rosa Queimado        — intervenção humana */
+  /* Apoio */
+  --creme-sombra:#DED3C3;  /* fios, divisórias, campos secundários */
+
+  /* Tipografia */
+  --f-serif:'Newsreader', Georgia, serif;          /* A · Editorial */
+  --f-sans:'IBM Plex Sans', Arial, sans-serif;     /* B · Técnica  */
+  --f-mono:'IBM Plex Mono', 'Courier New', monospace; /* B' · Indicadores */
+  --f-hand:'Caveat', cursive;                      /* C · Intervenção (provisória) */
+
+  /* Grid mestre — 12 colunas */
+  --m-x:14mm; --m-top:14mm; --m-bot:16mm;
+  --col:18.75mm; --gut:4mm;
+  /* Espaçamento — módulo 2 mm */
+  --s1:2mm; --s2:4mm; --s3:8mm; --s4:12mm; --s5:16mm; --s6:24mm; --s7:32mm;
+}
+
+@page{ size:297mm 210mm; margin:0; }
+*{ box-sizing:border-box; margin:0; padding:0; }
+html,body{ background:#9a958c; }
+body{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+
+.page{
+  position:relative; width:297mm; height:210mm; overflow:hidden;
+  page-break-after:always; break-after:page;
+  font-family:var(--f-sans); color:var(--carvao); background:var(--creme);
+  font-kerning:normal; font-feature-settings:"kern","liga";
+}
+@media screen{ .page{ margin-bottom:12px; } }
+.page:last-child{ page-break-after:auto; break-after:auto; }
+.abs{ position:absolute; }
+
+/* Indicadores técnicos */
+.mono{ font-family:var(--f-mono); font-size:5.6pt; letter-spacing:.08em; text-transform:uppercase; line-height:1.45; }
+.caps{ font-family:var(--f-sans); font-weight:500; font-size:6.4pt; letter-spacing:.16em; text-transform:uppercase; }
+.hand{ font-family:var(--f-hand); font-weight:500; color:var(--rosa); line-height:1; }
+
+/* Grid de depuração (?grid) */
+.gridview .page::after{
+  content:""; position:absolute; inset:var(--m-top) var(--m-x) var(--m-bot) var(--m-x);
+  background:repeating-linear-gradient(90deg, rgba(176,112,99,.16) 0 var(--col), transparent var(--col) calc(var(--col) + var(--gut)));
+  pointer-events:none; z-index:99;
+}

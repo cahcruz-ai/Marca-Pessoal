@@ -1,0 +1,151 @@
+# Cah Cruz — Brand Book · Etapa 1: Definição do Sistema
+
+**Versão 0.1 · Protótipo de direção · Novembro 2026 · Status: EM VALIDAÇÃO**
+
+> Tudo neste documento é **proposta de direção**. Nada aqui está aprovado até a validação explícita da Cah Cruz.
+
+---
+
+## 0. Base de análise: o que foi e o que não foi analisado
+
+| Insumo | Situação |
+|---|---|
+| Briefing estratégico (prompt mestre) | Analisado integralmente |
+| Referências visuais (Contima, Pinterest, Behance) | **Não foram fornecidas.** Nenhuma referência externa foi analisada; as decisões abaixo partem apenas do briefing. |
+| Logotipo, cores ou fontes já aprovados | **Não existem no repositório.** Tudo é proposta nova. |
+| Fotografias reais de Cah | **Não há nenhuma.** As páginas usam espaços reservados e estudos de composição desenhados, sinalizados como tal. |
+| Dados biográficos | Não fornecidos. Nenhum fato biográfico foi inventado. |
+
+**Pendência:** se você enviar referências (links ou imagens), eu faço uma leitura separando *inspiração* de *decisão* e reviso esta etapa.
+
+---
+
+## 1. Princípio de direção
+
+**Tensão central:** a precisão do método × a humanidade de quem o construiu.
+
+Três linguagens formam **um único sistema**, cada uma com uma função fixa:
+
+| Camada | Representa | Recursos | Proporção de uso |
+|---|---|---|---|
+| 01 Editorial | pensamento, autoria | serifada em grande escala, respiro, ritmo de leitura | dominante nas aberturas |
+| 02 Técnica | método, estrutura | grid aparente, numeração, fios, indicadores em mono, diagramas | presente em toda página, de forma discreta |
+| 03 Intervenção humana | autora em ação | sublinhados, círculos, notas manuscritas em rosa queimado | **no máximo 1 ou 2 por página** |
+
+**Regra de ouro da intervenção:** a anotação manual precisa ter função (revisar, apontar, validar). Ela nunca é ornamento. Na capa do protótipo, por exemplo, a única nota manuscrita é literalmente uma marca de revisão ("hipótese editorial — validar").
+
+**Assinatura reconhecível sem logotipo:**
+- Grid de 12 colunas visível como fios finos.
+- Régua técnica com marcações no topo.
+- Indicadores em mono, em caixa alta.
+- Contraste entre a serifada leve em escala monumental e a mono minúscula.
+- Uma única intervenção em rosa por página.
+
+---
+
+## 2. Paleta cromática (proposta pendente de validação)
+
+| Nome proposto | HEX | RGB | CMYK referencial* | Função semântica | Hierarquia |
+|---|---|---|---|---|---|
+| **Petróleo Estrutural** | `#163A42` | 22 · 58 · 66 | ≈ 90 · 55 · 50 · 45 | estrutura, institucional, campos de autoridade | primária |
+| **Bordô Assinatura** | `#6A1F2C` | 106 · 31 · 44 | ≈ 30 · 95 · 70 · 45 | ênfase editorial, numeração de seção, assinatura | secundária, pontual |
+| **Creme Papel** | `#F1EADF` | 241 · 234 · 223 | ≈ 4 · 6 · 12 · 0 | base de leitura, materialidade | base |
+| **Carvão Grafite** | `#23262B` | 35 · 38 · 43 | ≈ 70 · 60 · 55 · 70 | tipografia, precisão, contraste | texto |
+| **Rosa Queimado** | `#B07063` | 176 · 112 · 99 | ≈ 20 · 58 · 55 · 8 | intervenção humana, detalhes | acento (≤ 5% da área) |
+| *Creme Sombra* (apoio) | `#DED3C3` | 222 · 211 · 195 | ≈ 10 · 13 · 22 · 0 | fios, divisórias, campos secundários | apoio |
+
+\* **CMYK é uma estimativa.** A conversão oficial deve ser feita com perfil ICC **ISO Coated v2 (FOGRA39)** para papel couché, ou **PSO Uncoated (FOGRA47)** para papel não revestido, com **prova física de cor** antes de qualquer impressão. Os valores acima não substituem essa prova.
+
+**Proporção de referência por área:** Creme 55 · Petróleo 25 · Carvão 12 · Bordô 5 · Rosa 3.
+
+### Contraste WCAG 2.1 (calculado)
+
+| Combinação | Razão | Uso permitido |
+|---|---|---|
+| Carvão sobre Creme | **12,70 : 1** | texto corrido (AAA) |
+| Creme sobre Petróleo | **10,23 : 1** | texto corrido (AAA) |
+| Bordô sobre Creme | **9,52 : 1** | texto e títulos (AAA) |
+| Petróleo sobre Creme Sombra | 8,27 : 1 | texto (AAA) |
+| Rosa Queimado sobre Creme | 3,29 : 1 | **só** texto grande (≥ 18 pt) e elementos gráficos (AA grande / 1.4.11) |
+| Rosa Queimado sobre Petróleo | 3,11 : 1 | **só** texto grande e elementos gráficos |
+| Bordô sobre Petróleo | 1,07 : 1 | **proibido para texto**; só justaposição tonal de campos |
+| Carvão sobre Petróleo | 1,24 : 1 | **proibido** |
+
+O tom do rosa foi ajustado (de `#B9786B` para `#B07063`) para passar de 3 : 1 sobre o creme. **Regra para interfaces (Cah Cruz OS):** o rosa nunca carrega informação sozinho. Estados de status sempre combinam cor com rótulo de texto.
+
+---
+
+## 3. Sistema tipográfico (famílias reais e licenciadas)
+
+| Função | Família | Licença | Pesos oficiais | Por que esta família |
+|---|---|---|---|---|
+| **A · Editorial serifada** | **Newsreader** (Production Type) | SIL OFL 1.1, gratuita para uso comercial | 300 Light (display) · 400 · 500 · *Itálico 350* | Tem eixo óptico de 6 a 72 pt: fica refinada nos títulos grandes e legível nos textos pequenos. Personalidade intelectual sem soar artificial. |
+| **B · Técnica sans** | **IBM Plex Sans** | SIL OFL 1.1 | 300 · 400 · 500 · 600 · *Itálico 400* | Família ampla, de construção racional e precisa. Funciona bem em tela e no impresso. |
+| **B′ · Indicadores** (variante técnica) | **IBM Plex Mono** | SIL OFL 1.1 | 400 · 500 | Numeração, coordenadas, rótulos e metadados. É o que dá a voz técnica do sistema. |
+| **C · Intervenção manual** | **Caveat** *(provisória)* | SIL OFL 1.1 | 500 | Escrita legível e natural. **Recomendação:** substituir pela caligrafia real da Cah, digitalizada e vetorizada. Seria a única camada impossível de copiar. **Pendente.** |
+
+Todas estão no Google Fonts e já foram incorporadas ao repositório em `assets/fonts/`.
+
+### Escala tipográfica (impresso, A4 horizontal)
+
+| Nível | Família / peso | Tamanho / entrelinha | Tracking | Uso |
+|---|---|---|---|---|
+| Display | Newsreader 300, opsz 72 | 160–220 pt / 1,0 | −25 | capas, nome |
+| H1 | Newsreader 250–300 | 58 pt / 1,0 | −20 | número de seção |
+| H2 | Newsreader 380 + itálico 340 | 27–30 pt / 1,0 | −12 | título de página |
+| H3 | Newsreader 400 | 18 pt / 1,15 | −5 | subtítulo |
+| H4 / Lead | Newsreader 400 | 10–11 pt / 1,3 | 0 | abertura de texto |
+| H5 | Plex Sans 500, caixa alta | 6,4 pt | +160 | sobretítulos |
+| H6 / Indicador | Plex Mono 400, caixa alta | 5,3–5,6 pt / 1,45 | +80 | rótulos, paginação, coordenadas |
+| Corpo | Plex Sans 400 | 6,9–8 pt / 1,55 | 0 | texto corrido |
+| Legenda | Plex Sans 400 | 5,8 pt / 1,42 | 0 | legendas |
+| Nota manual | Caveat 500 | 13–15 pt | 0 | intervenção (máximo de 2 por página) |
+
+**Alinhamento:** sempre à esquerda, sem justificar. **Proibido:** serifada em caixa alta espaçada; sans em títulos grandes; manuscrita em texto corrido; mais de três famílias por peça.
+
+---
+
+## 4. Grid e arquitetura editorial
+
+- **Formato:** A4 horizontal, 297 × 210 mm.
+- **Margens:** 14 mm nas laterais e no topo; 16 mm na base (onde fica o rodapé).
+- **Grid:** 12 colunas de 18,75 mm, com *gutter* de 4 mm. A área útil tem 269 × 180 mm.
+- **Início de cada coluna (x, em mm):** 14 · 36,75 · 59,5 · 82,25 · 105 · 127,75 · 150,5 · 173,25 · 196 · 218,75 · 241,5 · 264,25.
+- **Módulo de espaçamento:** 2 mm. Escala: 2 · 4 · 8 · 12 · 16 · 24 · 32 mm.
+- **Divisão recorrente:** 3 + 9 colunas (página técnica e de fotografia) e 8 + 4 colunas (capa e aberturas).
+- **Marcadores fixos:** cabeçalho em mono a 12 mm do topo, fio a 18,6 mm, rodapé a 197,6 mm.
+
+Os quatro modelos de composição (abertura, conceitual, técnica e aplicação) serão especificados na Etapa 3. Os dois protótipos já mostram os modelos **Abertura** (8 + 4) e **Técnica/fotográfica** (3 + 9). Em `output/*_grid.png` dá para ver as colunas sobrepostas a cada página.
+
+---
+
+## 5. Princípios editoriais
+
+1. **Toda página tem uma função**: posicionar, explicar, especificar, exemplificar ou demonstrar.
+2. **Hipótese não é decisão.** Itens não validados levam a marca "proposta" ou "em validação".
+3. **Nada fictício apresentado como real.** Fotos, mockups, logotipos e depoimentos inexistentes aparecem sempre sinalizados.
+4. **Densidade e respiro se alternam.** Uma página monumental, depois uma página técnica.
+5. **Linguagem verbal:** direta, adulta e precisa. Sem clichês motivacionais e sem referências religiosas explícitas. Valores como honra, responsabilidade, prudência e excelência aparecem na forma, não em slogans.
+
+---
+
+## 6. Especificações técnicas de saída
+
+- Renderização a partir de HTML/CSS com Chromium (`scripts/render.js`), gerando PDF vetorial em RGB.
+- **Fontes incorporadas** (verificado com `pdffonts`). Observação: as fontes variáveis (Newsreader, Plex Sans, Caveat) entram no PDF como Type 3. Continuam vetoriais e incorporadas, mas o arquivo-fonte (master) para gráfica deve ser montado em InDesign ou Affinity com as fontes estáticas.
+- Os "estudos de composição" são desenhos vetoriais em SVG, não imagens.
+- **Versão para impressão (PDF/X-4 com sangria e perfil FOGRA39) não é gerada por esta ferramenta.** Ela fica pendente para a etapa de fechamento de arquivo.
+
+---
+
+## 7. Decisões a validar (checklist para a Cah)
+
+- [ ] Direção geral da capa: petróleo e creme, nome monumental que atravessa os dois campos
+- [ ] Paleta e seus códigos HEX (§2)
+- [ ] Trio tipográfico Newsreader + IBM Plex + camada manual (§3)
+- [ ] Substituir Caveat pela sua caligrafia real (recomendado)
+- [ ] "Domínio Vivido" como nome de território (hoje marcado como hipótese)
+- [ ] Frase de tese: "A experiência fundamenta. O método estrutura. A identidade materializa."
+- [ ] Direção fotográfica "a autoridade em ação" (luz, temperatura, enquadramentos)
+- [ ] Ensaio fotográfico real: data, local e fotógrafo (pré-requisito para a versão final)
+- [ ] Envio de referências visuais, se houver
