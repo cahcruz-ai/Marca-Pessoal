@@ -1,0 +1,359 @@
+<!--PAGE id=combinacoes theme=light part="Parte II — Sistema visual" sec="08 · Combinações e usos" foot="Contraste WCAG 2.1 calculado sobre os valores HEX oficiais. Dourado nunca carrega texto corrido, mesmo quando o contraste permite."-->
+<div class="abs intro">
+  <div class="n">08</div>
+  <h2>Combinações <em>e usos.</em></h2>
+  <p class="lead">Cinco cores formam um sistema de pares. Cada célula ao lado diz se aquela combinação pode carregar texto.</p>
+  <div class="tbl" style="--tc:9mm 1fr;margin-top:4mm">
+    <div class="r"><b class="yes">✓</b><span><b>Texto corrido.</b> Contraste ≥ 4,5 : 1.</span></div>
+    <div class="r"><b style="color:#8A5A12">◐</b><span><b>Só texto grande</b> (≥ 18 pt) e elementos gráficos. 3 a 4,5 : 1.</span></div>
+    <div class="r"><b class="no">✕</b><span><b>Proibido para texto.</b> Só justaposição de campos.</span></div>
+  </div>
+  <p class="xs muted" style="margin-top:4mm">Linhas: cor de fundo. Colunas: cor do texto ou do elemento.</p>
+</div>
+
+<div class="abs" id="mx" style="left:82.25mm;top:24mm;width:200.75mm"></div>
+
+<div class="abs" style="left:82.25mm;top:110mm;width:109.75mm">
+  <span class="k">Em superfícies reais</span>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:3mm">
+    <div><div style="height:30mm;background:var(--azul);position:relative"><div style="position:absolute;left:4mm;top:5mm;width:10mm;height:.3mm;background:var(--dourado)"></div><div class="serif" style="position:absolute;left:4mm;top:8mm;color:var(--creme);font-size:9pt">SCALA</div></div><p class="xs" style="margin-top:1.4mm">Capa de caderno: azul + relevo + fio dourado.</p></div>
+    <div><div style="height:30mm;background:var(--vinho);position:relative"><div class="serif" style="position:absolute;left:4mm;bottom:4mm;color:var(--creme);font-size:9pt;line-height:1.1">Proposta<br>comercial</div></div><p class="xs" style="margin-top:1.4mm">Pasta: vinho + creme. Assinatura de peça.</p></div>
+    <div><div class="frame-line" style="height:30mm;background:var(--creme);position:relative;padding:3mm"><div style="height:.4mm;background:rgba(23,18,22,.6);margin:2mm 0 1.6mm;width:80%"></div><div style="height:.4mm;background:rgba(23,18,22,.6);margin-bottom:1.6mm;width:70%"></div><div style="height:.4mm;background:rgba(23,18,22,.6);width:76%"></div><div class="hand" style="font-size:9pt;margin-top:3mm">revisar</div></div><p class="xs" style="margin-top:1.4mm">Documento: creme + tinta + rosa profundo.</p></div>
+    <div><div class="frame-line" style="height:30mm;background:#FBF8F3;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:30%;background:var(--azul)"></div><div style="position:absolute;left:38%;top:5mm;width:50%;height:2mm;background:rgba(23,18,22,.15)"></div><div style="position:absolute;left:38%;bottom:5mm;width:36%;height:5mm;background:var(--vinho)"></div></div><p class="xs" style="margin-top:1.4mm">Interface: azul estrutura, vinho ação.</p></div>
+  </div>
+</div>
+
+<div class="abs" style="left:196mm;top:110mm;width:87mm">
+  <span class="k" style="color:var(--vinho)">Usos inadequados</span>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:3mm">
+    <div><div style="height:30mm;background:var(--azul);display:flex;align-items:center;justify-content:center;position:relative"><span class="serif" style="color:var(--vinho);font-size:12pt">Aa</span><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.4mm">Vinho sobre azul.</p></div>
+    <div><div class="frame-line" style="height:30mm;background:var(--creme);display:flex;align-items:center;justify-content:center;position:relative"><span class="sm" style="color:var(--rosa)">texto rosa</span><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.4mm">Rosa em texto sobre creme.</p></div>
+    <div><div style="height:30mm;background:linear-gradient(135deg,#8C6A35,#E3C78E 50%,#8C6A35);position:relative"><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.4mm">Dourado em grande área ou degradê.</p></div>
+    <div><div style="height:30mm;background:var(--rosa);display:flex;align-items:center;justify-content:center;position:relative"><span class="serif" style="color:var(--creme);font-size:12pt">Aa</span><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.4mm">Creme sobre rosa.</p></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const C={Azul:'#0F1F3B',Vinho:'#651B32',Creme:'#F5F0E8',Rosa:'#C98F9A',Tinta:'#171216',Dourado:'#B0894F'};
+  const L=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255).map(c=>c<=.04045?c/12.92:((c+.055)/1.055)**2.4).reduce((a,c,i)=>a+c*[.2126,.7152,.0722][i],0);
+  const cr=(a,b)=>{const x=[L(a),L(b)].sort((p,q)=>q-p);return (x[0]+.05)/(x[1]+.05)};
+  const bgs=['Azul','Vinho','Creme','Rosa','Tinta'], fgs=['Azul','Vinho','Creme','Rosa','Tinta','Dourado'];
+  let h='<div style="display:grid;grid-template-columns:20mm repeat(6,1fr);gap:1.2mm;align-items:stretch">';
+  h+='<span></span>'+fgs.map(f=>`<span class="k" style="margin:0;align-self:end">${f}</span>`).join('');
+  for(const b of bgs){
+    h+=`<span class="k" style="margin:0;align-self:center">${b}</span>`;
+    for(const f of fgs){
+      if(f===b){h+=`<div style="height:13mm;background:${C[b]};opacity:.25"></div>`;continue;}
+      const r=cr(C[b],C[f]); const v=r>=4.5?['✓','#2F5D3A']:r>=3?['◐','#8A5A12']:['✕','#651B32'];
+      const lt=['Creme','Rosa'].includes(b);
+      h+=`<div style="height:13mm;background:${C[b]};position:relative;${b==='Creme'?'outline:.2mm solid rgba(23,18,22,.15);outline-offset:-.2mm;':''}">
+        <span class="serif" style="position:absolute;left:2.4mm;top:1.6mm;font-size:13pt;color:${C[f]}">Aa</span>
+        <span style="position:absolute;right:1.6mm;bottom:1.2mm;font-family:var(--f-mono);font-size:4.8pt;padding:.3mm .8mm;background:${lt?'rgba(255,255,255,.6)':'rgba(245,240,232,.92)'};color:${v[1]}">${v[0]} ${r.toFixed(2).replace('.',',')}</span></div>`;
+    }
+  }
+  document.getElementById('mx').innerHTML=h+'</div>';
+})();
+</script>
+
+<!--PAGE id=tipografia theme=light part="Parte II — Sistema visual" sec="09 · Sistema tipográfico" foot="Todas as famílias: SIL Open Font License 1.1 — uso comercial livre, incorporação permitida."-->
+<div class="abs intro">
+  <div class="n">09</div>
+  <h2>Sistema <em>tipográfico.</em></h2>
+  <p class="lead">Três vozes, três funções fixas: pensar, especificar, intervir.</p>
+  <div class="body"><p>A serifada carrega ideias. A sans carrega informação. A manuscrita marca a presença da autora — e só aparece quando revisa, aponta ou valida.</p><p>Uma peça usa no máximo as três famílias. Nenhuma delas substitui a função da outra.</p></div>
+</div>
+
+<div class="abs" style="left:82.25mm;top:24mm;width:64.25mm">
+  <span class="k">A · Editorial serifada</span>
+  <div class="serif" style="font-size:78pt;line-height:.9;font-weight:300;letter-spacing:-.03em;font-variation-settings:'opsz' 72">Aa</div>
+  <div class="h3" style="margin-top:3mm">Newsreader</div>
+  <p class="xs muted">Production Type · Google Fonts · OFL</p>
+  <div class="gold-rule" style="width:14mm;margin:3mm 0"></div>
+  <p class="sm"><b>Função:</b> títulos, manifesto, conceitos, grandes aberturas, citações.</p>
+  <p class="sm" style="margin-top:1.4mm"><b>Pesos:</b> 250–300 display · 380–400 títulos · 500 ênfase · itálico 340.</p>
+  <p class="sm" style="margin-top:1.4mm"><b>Por quê:</b> eixo óptico de 6 a 72 pt — refinada em escala monumental, legível em texto.</p>
+  <p class="serif" style="font-size:11pt;line-height:1.3;margin-top:4mm">O domínio não se declara. <em>Se constrói.</em></p>
+</div>
+<div class="abs" style="left:150.5mm;top:24mm;width:64.25mm">
+  <span class="k">B · Técnica sans + mono</span>
+  <div style="font-size:78pt;line-height:.9;font-weight:400;letter-spacing:-.04em">Aa</div>
+  <div class="h3" style="margin-top:3mm">IBM Plex Sans <span class="muted">&amp; Mono</span></div>
+  <p class="xs muted">IBM · Google Fonts · OFL</p>
+  <div class="gold-rule" style="width:14mm;margin:3mm 0"></div>
+  <p class="sm"><b>Função:</b> texto corrido, legendas, tabelas, diagramas, interface. Mono para rótulos, numeração e indicadores.</p>
+  <p class="sm" style="margin-top:1.4mm"><b>Pesos:</b> Sans 300 · 400 · 500 · 600 · itálico 400. Mono 400 · 500.</p>
+  <p class="sm" style="margin-top:1.4mm"><b>Por quê:</b> construção racional, ampla família, desempenho idêntico em tela e papel.</p>
+  <p style="font-size:8pt;line-height:1.45;margin-top:4mm">Credor, saldo, parcela, juros e atraso de cada dívida.</p>
+  <p class="mono" style="margin-top:1.4mm;color:var(--azul)">Fase 01 · Rastrear · Prazo 24/10</p>
+</div>
+<div class="abs" style="left:218.75mm;top:24mm;width:64.25mm">
+  <span class="k">C · Intervenção manual</span>
+  <div class="hand" style="font-size:78pt;line-height:.9">Aa</div>
+  <div class="h3" style="margin-top:3mm">Caveat <span class="tag pend" style="vertical-align:middle">Provisória</span></div>
+  <p class="xs muted">Impallari Type · Google Fonts · OFL</p>
+  <div class="gold-rule" style="width:14mm;margin:3mm 0"></div>
+  <p class="sm"><b>Função:</b> anotações, sublinhados, marcas de revisão, notas de validação. No máximo duas por página.</p>
+  <p class="sm" style="margin-top:1.4mm"><b>Peso:</b> 500.</p>
+  <p class="sm" style="margin-top:1.4mm"><b>Substituição prevista:</b> caligrafia real de Cah, digitalizada e vetorizada — a única camada impossível de copiar.</p>
+  <p class="hand" style="font-size:16pt;margin-top:4mm">uma ação por vez</p>
+</div>
+
+<!--PAGE id=escala theme=light part="Parte II — Sistema visual" sec="09 · Escala e regras" foot="Amostras de Display e H1 em tamanho real nas páginas de abertura e capa. Valores em tela: base 16 px."-->
+<div class="abs" style="left:14mm;top:24mm;width:269mm">
+  <div style="display:grid;grid-template-columns:22mm 1fr 44mm 30mm 18mm 18mm;gap:3mm;padding-bottom:1.4mm;border-bottom:.25mm solid var(--tinta)">
+    <span class="k" style="margin:0">Nível</span><span class="k" style="margin:0">Amostra</span><span class="k" style="margin:0">Família · peso</span><span class="k" style="margin:0">Impresso</span><span class="k" style="margin:0">Tracking</span><span class="k" style="margin:0">Tela</span>
+  </div>
+  <div class="tbl" style="--tc:22mm 1fr 44mm 30mm 18mm 18mm">
+    <div class="r" style="align-items:center"><b>Display</b><span class="serif" style="font-size:34pt;font-weight:300;letter-spacing:-.025em;line-height:1">Cah Cruz <span class="xs muted" style="font-family:var(--f-sans);letter-spacing:0">(reduzida)</span></span><span>Newsreader 300 · opsz 72</span><span>160–220 pt / 1,0</span><span>−25</span><span>64–96 px</span></div>
+    <div class="r" style="align-items:center"><b>H1</b><span class="serif" style="font-size:40pt;font-weight:250;letter-spacing:-.02em;line-height:1;color:var(--vinho)">07 <span class="xs muted" style="font-family:var(--f-sans);letter-spacing:0;color:var(--tinta)">(reduzida)</span></span><span>Newsreader 250–300</span><span>58 pt / 1,0</span><span>−20</span><span>48 px</span></div>
+    <div class="r" style="align-items:center"><b>H2</b><span class="serif" style="font-size:25pt;font-weight:380;letter-spacing:-.012em;line-height:1.05">Domínio <em style="font-weight:340">Vivido.</em></span><span>Newsreader 380 + itálico 340</span><span>25–30 pt / 1,0</span><span>−12</span><span>36 px</span></div>
+    <div class="r" style="align-items:center"><b>H3</b><span class="serif" style="font-size:13pt">Experiência transformada em método.</span><span>Newsreader 400</span><span>13–18 pt / 1,15</span><span>−5</span><span>24 px</span></div>
+    <div class="r" style="align-items:center"><b>Lead</b><span class="serif" style="font-size:10.2pt">Fotografamos o trabalho acontecendo — não a pose de quem trabalha.</span><span>Newsreader 400</span><span>10–11 pt / 1,3</span><span>0</span><span>18 px</span></div>
+    <div class="r" style="align-items:center"><b>H5</b><span class="caps">Visual identity system</span><span>Plex Sans 500 · caixa alta</span><span>6,4 pt</span><span>+160</span><span>12 px</span></div>
+    <div class="r" style="align-items:center"><b>H6</b><span class="mono" style="color:var(--azul)">Parte II — Sistema visual · p. 18</span><span>Plex Mono 400 · caixa alta</span><span>5,3–5,6 pt / 1,45</span><span>+80</span><span>11 px</span></div>
+    <div class="r" style="align-items:center"><b>Corpo</b><span style="font-size:6.9pt;line-height:1.55">A câmera registra decisões em curso: a mão que reescreve, o documento revisado, a mesa em uso.</span><span>Plex Sans 400</span><span>6,9–8 pt / 1,55</span><span>0</span><span>16 px</span></div>
+    <div class="r" style="align-items:center"><b>Legenda</b><span style="font-size:5.8pt">Plano médio · 50 mm · luz lateral esquerda.</span><span>Plex Sans 400</span><span>5,8 pt / 1,42</span><span>0</span><span>13 px</span></div>
+    <div class="r" style="align-items:center"><b>Nota</b><span class="hand" style="font-size:14pt">conferir no impresso</span><span>Caveat 500</span><span>13–15 pt</span><span>0</span><span>22 px</span></div>
+  </div>
+</div>
+
+<div class="abs" style="left:14mm;top:138mm;width:269mm;display:grid;grid-template-columns:repeat(6,1fr);gap:4mm">
+  <div><div class="frame-line" style="height:18mm;display:flex;align-items:center;padding:0 3mm"><span class="serif" style="font-size:12pt">Alinhado à <em>esquerda.</em></span></div><p class="xs" style="margin-top:1.2mm"><span class="yes">✓</span> Sempre à esquerda, sem justificar.</p></div>
+  <div><div class="frame-line" style="height:18mm;display:flex;align-items:center;padding:0 3mm"><span class="serif" style="font-size:11pt">Serifada + <span style="font-family:var(--f-sans);font-size:8pt">sans</span></span></div><p class="xs" style="margin-top:1.2mm"><span class="yes">✓</span> Contraste de função, não de enfeite.</p></div>
+  <div><div class="frame-line" style="height:18mm;display:flex;align-items:center;padding:0 3mm;position:relative"><span class="serif" style="font-size:9pt;letter-spacing:.3em;text-transform:uppercase">Domínio</span><span class="no" style="position:absolute;right:1.4mm;top:1mm">✕</span></div><p class="xs" style="margin-top:1.2mm"><span class="no">✕</span> Serifada em caixa alta espaçada.</p></div>
+  <div><div class="frame-line" style="height:18mm;display:flex;align-items:center;padding:0 3mm;position:relative"><span style="font-size:15pt;font-weight:600;letter-spacing:-.03em">Domínio</span><span class="no" style="position:absolute;right:1.4mm;top:1mm">✕</span></div><p class="xs" style="margin-top:1.2mm"><span class="no">✕</span> Sans em títulos de abertura.</p></div>
+  <div><div class="frame-line" style="height:18mm;display:flex;align-items:center;padding:0 3mm;position:relative"><span class="hand" style="font-size:9pt;line-height:1.1;color:var(--tinta)">Texto corrido inteiro em letra manual, parágrafo após parágrafo</span><span class="no" style="position:absolute;right:1.4mm;top:1mm">✕</span></div><p class="xs" style="margin-top:1.2mm"><span class="no">✕</span> Manuscrita em texto corrido.</p></div>
+  <div><div class="frame-line" style="height:18mm;display:flex;align-items:center;padding:0 3mm;position:relative"><span style="font-size:6pt;text-align:justify;line-height:1.3;word-spacing:.6em">Texto justificado cria rios de espaço e quebra ritmo de leitura</span><span class="no" style="position:absolute;right:1.4mm;top:1mm">✕</span></div><p class="xs" style="margin-top:1.2mm"><span class="no">✕</span> Texto justificado.</p></div>
+</div>
+
+<!--PAGE id=prancha theme=dark part="Parte II — Sistema visual" sec="09 · Prancha tipográfica" foot="Prancha expressiva: demonstra o sistema em escala. As anotações técnicas fazem parte da linguagem."-->
+<div class="abs serif" style="left:11mm;top:22mm;font-weight:250;font-size:132pt;line-height:1;letter-spacing:-.035em;font-variation-settings:'opsz' 72">Critério.</div>
+<div class="abs mono" style="left:196mm;top:33mm;color:var(--dourado)">Newsreader 250 · 132 pt · −35</div>
+<div class="abs serif" style="left:58mm;top:78mm;font-style:italic;font-weight:300;font-size:96pt;line-height:1;letter-spacing:-.03em;color:var(--rosa)">método,</div>
+<div class="abs mono" style="left:14mm;top:92mm;width:40mm;color:var(--dourado)">Itálico 300<br>96 pt · rosa antigo<br>6,16 : 1</div>
+<div class="abs serif" style="left:150mm;top:116mm;font-weight:400;font-size:60pt;line-height:1;letter-spacing:-.02em">decisão.</div>
+<svg class="abs" style="left:150mm;top:138mm;width:76mm;height:6mm;overflow:visible" viewBox="0 0 76 6"><path d="M1,3 C18,2 36,4 52,2.6 C62,1.8 70,2.8 75,1.6" fill="none" stroke="#C98F9A" stroke-width=".6" stroke-linecap="round"/></svg>
+<div class="abs gold-rule" style="left:14mm;top:150mm;width:110mm"></div>
+<div class="abs" style="left:14mm;top:156mm;width:110mm;display:grid;grid-template-columns:repeat(5,1fr);gap:2mm">
+  <div><span class="mono" style="color:var(--dourado)">01</span><div class="caps" style="margin-top:1mm">Rastrear</div></div>
+  <div><span class="mono" style="color:var(--dourado)">02</span><div class="caps" style="margin-top:1mm">Estancar</div></div>
+  <div><span class="mono" style="color:var(--dourado)">03</span><div class="caps" style="margin-top:1mm">Reconstruir</div></div>
+  <div><span class="mono" style="color:var(--dourado)">04</span><div class="caps" style="margin-top:1mm">Construir</div></div>
+  <div><span class="mono" style="color:var(--dourado)">05</span><div class="caps" style="margin-top:1mm">Consolidar</div></div>
+</div>
+<p class="abs" style="left:196mm;top:156mm;width:87mm;font-size:7.4pt;line-height:1.55;color:rgba(245,240,232,.85)">A técnica oferece precisão. A experiência oferece perspectiva. O pensamento crítico estabelece critérios. A execução transforma decisões em realidade.</p>
+<div class="abs mono" style="left:196mm;top:178mm;color:rgba(245,240,232,.5)">Plex Sans 400 · 7,4 / 11,5 pt</div>
+
+<!--PAGE id=grid theme=light part="Parte II — Sistema visual" sec="10 · Grid e arquitetura editorial" foot="Grid mestre válido para todo documento A4 horizontal. Para A4 vertical, ver modelos de composição."-->
+<div class="abs intro">
+  <div class="n">10</div>
+  <h2>Grid <em>mestre.</em></h2>
+  <p class="lead">Doze colunas, um módulo de 2 mm, quatro linhas fixas. Nenhuma página reinventa a estrutura.</p>
+  <div class="tbl" style="--tc:21mm 1fr;margin-top:3mm">
+    <div class="r"><b>Formato</b><span>A4 horizontal · 297 × 210 mm</span></div>
+    <div class="r"><b>Margens</b><span>14 mm laterais e topo · 16 mm base</span></div>
+    <div class="r"><b>Colunas</b><span>12 × 18,75 mm</span></div>
+    <div class="r"><b>Gutter</b><span>4 mm</span></div>
+    <div class="r"><b>Área útil</b><span>269 × 180 mm</span></div>
+    <div class="r"><b>Módulo</b><span>2 mm · escala 2 · 4 · 8 · 12 · 16 · 24 · 32</span></div>
+    <div class="r"><b>Cabeçalho</b><span>mono a 12 mm · régua a 18,6 mm</span></div>
+    <div class="r"><b>Conteúdo</b><span>inicia a 24 mm</span></div>
+    <div class="r"><b>Rodapé</b><span>mono a 197,6 mm</span></div>
+    <div class="r"><b>Divisões</b><span>3 + 9 (técnica) · 8 + 4 (abertura) · 4 × 3 (aplicação)</span></div>
+  </div>
+</div>
+<svg class="abs" style="left:82.25mm;top:24mm;width:200.75mm;height:141.95mm" viewBox="0 0 297 210">
+  <rect x="0" y="0" width="297" height="210" fill="#FBF8F3" stroke="rgba(23,18,22,.35)" stroke-width=".5"/>
+  <g fill="rgba(163,95,108,.14)">
+    <rect x="14" y="14" width="18.75" height="180"/><rect x="36.75" y="14" width="18.75" height="180"/><rect x="59.5" y="14" width="18.75" height="180"/><rect x="82.25" y="14" width="18.75" height="180"/><rect x="105" y="14" width="18.75" height="180"/><rect x="127.75" y="14" width="18.75" height="180"/><rect x="150.5" y="14" width="18.75" height="180"/><rect x="173.25" y="14" width="18.75" height="180"/><rect x="196" y="14" width="18.75" height="180"/><rect x="218.75" y="14" width="18.75" height="180"/><rect x="241.5" y="14" width="18.75" height="180"/><rect x="264.25" y="14" width="18.75" height="180"/>
+  </g>
+  <rect x="14" y="14" width="269" height="180" fill="none" stroke="#A35F6C" stroke-width=".4" stroke-dasharray="2 1.4"/>
+  <line x1="14" y1="18.6" x2="283" y2="18.6" stroke="#171216" stroke-width=".4"/>
+  <line x1="14" y1="24" x2="283" y2="24" stroke="#0F1F3B" stroke-width=".3" stroke-dasharray="1 1"/>
+  <line x1="14" y1="197.6" x2="283" y2="197.6" stroke="#171216" stroke-width=".3"/>
+  <rect x="14" y="10" width="40" height="2.2" fill="rgba(23,18,22,.45)"/><rect x="243" y="10" width="40" height="2.2" fill="rgba(23,18,22,.45)"/>
+  <rect x="14" y="198.6" width="40" height="2" fill="rgba(23,18,22,.35)"/>
+  <rect x="14" y="27" width="20" height="14" fill="#651B32" opacity=".85"/>
+  <rect x="14" y="47" width="60" height="9" fill="rgba(23,18,22,.75)"/>
+  <rect x="14" y="60" width="56" height="3" fill="rgba(23,18,22,.35)"/><rect x="14" y="65" width="62" height="3" fill="rgba(23,18,22,.35)"/><rect x="14" y="70" width="48" height="3" fill="rgba(23,18,22,.35)"/>
+  <rect x="82.25" y="27" width="200.75" height="100" fill="#0F1F3B" opacity=".88"/>
+  <rect x="82.25" y="133" width="64.25" height="40" fill="rgba(23,18,22,.12)"/><rect x="150.5" y="133" width="64.25" height="40" fill="rgba(23,18,22,.12)"/><rect x="218.75" y="133" width="64.25" height="40" fill="rgba(23,18,22,.12)"/>
+  <g font-family="IBM Plex Mono" font-size="4.4" fill="#0F1F3B">
+    <text x="16" y="7">MARGEM 14</text><text x="150" y="207.6" text-anchor="middle">MARGEM BASE 16</text>
+    <text x="84" y="36" fill="#F5F0E8">c4 → c12 · 9 COLUNAS</text><text x="16" y="34" fill="#F5F0E8">c1–c3</text>
+    <text x="288" y="20" text-anchor="end" font-size="3.6">18,6</text><text x="288" y="26" text-anchor="end" font-size="3.6">24</text><text x="288" y="199" text-anchor="end" font-size="3.6">197,6</text>
+  </g>
+  <g stroke="#A35F6C" stroke-width=".35"><line x1="32.75" y1="186" x2="36.75" y2="186"/></g>
+  <text x="34.75" y="190.8" font-family="IBM Plex Mono" font-size="3.6" fill="#A35F6C" text-anchor="middle">4</text>
+</svg>
+<div class="abs hand" style="left:236mm;top:170mm;font-size:13pt;transform:rotate(-3deg)">tudo começa na régua</div>
+
+<!--PAGE id=modelos theme=light part="Parte II — Sistema visual" sec="10 · Modelos de composição" foot="Os modelos são páginas-mestre. Variações são permitidas dentro do grid; mudanças de estrutura exigem validação (p. {{p:governanca}})."-->
+<div class="abs" style="left:14mm;top:24mm;width:269mm;display:flex;align-items:baseline;gap:6mm">
+  <span class="serif" style="font-weight:250;font-size:40pt;color:var(--vinho);line-height:1">10</span>
+  <span class="serif" style="font-size:22pt;font-weight:380">Quatro modelos <em style="font-weight:340">de composição.</em></span>
+  <span class="sm muted" style="margin-left:auto;width:90mm">Toda página futura parte de um destes quatro modelos. Eles garantem ritmo — alternância entre densidade e respiro — sem reinventar a identidade.</span>
+</div>
+<div class="abs" style="left:14mm;top:48mm;width:269mm;display:grid;grid-template-columns:repeat(4,1fr);gap:4mm">
+  <div>
+    <svg viewBox="0 0 297 210" style="width:100%;display:block" class="shadow"><rect width="297" height="210" fill="#0F1F3B"/><text x="12" y="110" font-family="Newsreader" font-weight="250" font-size="120" fill="#F5F0E8">II</text><rect x="173" y="98" width="22" height="1.2" fill="#B0894F"/><rect x="173" y="106" width="90" height="12" fill="#F5F0E8" opacity=".9"/><rect x="173" y="122" width="60" height="12" fill="#F5F0E8" opacity=".9"/><g fill="rgba(245,240,232,.3)"><rect x="173" y="150" width="110" height="1"/><rect x="173" y="158" width="110" height="1"/><rect x="173" y="166" width="110" height="1"/></g></svg>
+    <span class="k" style="margin-top:3mm">Modelo 1</span><div class="h3">Abertura de seção</div>
+    <p class="sm"><b>Quando:</b> partes do documento, capítulos de apresentação, capas de série.</p>
+    <p class="sm" style="margin-top:1.2mm"><b>Regra:</b> uma ideia, um número, até 30 palavras. Campo azul ou vinho. Grid 8 + 4.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 297 210" style="width:100%;display:block" class="shadow"><rect width="297" height="210" fill="#F5F0E8"/><rect x="14" y="18" width="269" height=".6" fill="#171216" opacity=".3"/><rect x="14" y="40" width="120" height="14" fill="#651B32" opacity=".85"/><rect x="14" y="58" width="90" height="14" fill="#651B32" opacity=".85"/><g fill="rgba(23,18,22,.35)"><rect x="196" y="120" width="87" height="3"/><rect x="196" y="127" width="80" height="3"/><rect x="196" y="134" width="84" height="3"/><rect x="196" y="141" width="70" height="3"/></g><path d="M14,82 C40,80 70,83 100,80" stroke="#A35F6C" stroke-width="1.2" fill="none"/></svg>
+    <span class="k" style="margin-top:3mm">Modelo 2</span><div class="h3">Página conceitual</div>
+    <p class="sm"><b>Quando:</b> manifesto, posicionamento, teses, reflexões editoriais.</p>
+    <p class="sm" style="margin-top:1.2mm"><b>Regra:</b> ≥ 60% de respiro. Serifada dominante. No máximo uma intervenção manual.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 297 210" style="width:100%;display:block" class="shadow"><rect width="297" height="210" fill="#F5F0E8"/><rect x="14" y="18" width="269" height=".6" fill="#171216" opacity=".3"/><rect x="14" y="26" width="22" height="16" fill="#651B32" opacity=".85"/><rect x="14" y="48" width="56" height="8" fill="#171216" opacity=".75"/><g fill="rgba(23,18,22,.3)"><rect x="14" y="62" width="60" height="2.4"/><rect x="14" y="67" width="54" height="2.4"/><rect x="14" y="72" width="58" height="2.4"/></g><g fill="none" stroke="rgba(23,18,22,.35)" stroke-width=".6"><rect x="82" y="26" width="201" height="80"/><line x1="82" y1="40" x2="283" y2="40"/><line x1="82" y1="54" x2="283" y2="54"/><line x1="82" y1="68" x2="283" y2="68"/><line x1="82" y1="82" x2="283" y2="82"/><line x1="150" y1="26" x2="150" y2="106"/></g><line x1="82" y1="150" x2="283" y2="150" stroke="#0F1F3B" stroke-width="1"/><g fill="#0F1F3B"><circle cx="100" cy="150" r="5"/><circle cx="145" cy="150" r="5"/><circle cx="190" cy="150" r="5" fill="#F5F0E8" stroke="#651B32" stroke-width="1.6"/><circle cx="235" cy="150" r="5" fill="#F5F0E8" stroke="#0F1F3B" stroke-dasharray="1.5 1"/><circle cx="275" cy="150" r="5" fill="#F5F0E8" stroke="#0F1F3B" stroke-dasharray="1.5 1"/></g></svg>
+    <span class="k" style="margin-top:3mm">Modelo 3</span><div class="h3">Página técnica</div>
+    <p class="sm"><b>Quando:</b> especificações, métodos, instrumentos, diagnósticos, relatórios.</p>
+    <p class="sm" style="margin-top:1.2mm"><b>Regra:</b> grid 3 + 9. Tudo alinhado a colunas. Rótulos em mono e numeração obrigatórios.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 297 210" style="width:100%;display:block" class="shadow"><rect width="297" height="210" fill="#F5F0E8"/><rect x="14" y="18" width="269" height=".6" fill="#171216" opacity=".3"/><rect x="14" y="26" width="22" height="16" fill="#651B32" opacity=".85"/><rect x="14" y="48" width="56" height="8" fill="#171216" opacity=".75"/><rect x="82" y="26" width="98" height="140" fill="#2A2F3A"/><rect x="185" y="26" width="98" height="66" fill="#6B5B4E"/><rect x="185" y="100" width="46" height="66" fill="#9A8E7E"/><rect x="237" y="100" width="46" height="66" fill="#3C4352"/><g fill="rgba(23,18,22,.4)"><rect x="82" y="172" width="70" height="2.4"/><rect x="185" y="172" width="46" height="2.4"/><rect x="237" y="172" width="46" height="2.4"/></g></svg>
+    <span class="k" style="margin-top:3mm">Modelo 4</span><div class="h3">Aplicação e estudo de caso</div>
+    <p class="sm"><b>Quando:</b> fotografia, mockups, aplicações, portfólio, resultados.</p>
+    <p class="sm" style="margin-top:1.2mm"><b>Regra:</b> imagens no grid 9 colunas. Toda imagem tem legenda e indica se é real, mockup ou estudo.</p>
+  </div>
+</div>
+
+<!--PAGE id=grafismos theme=light part="Parte II — Sistema visual" sec="11 · Grafismos de processo" foot="Fases do MDI: nomes aprovados. Descrições curtas das fases: proposta editorial a validar com o método."-->
+<div class="abs intro">
+  <div class="n">11</div>
+  <h2>Grafismos <em>de processo.</em></h2>
+  <p class="lead">A linguagem gráfica nasce do Método Domínio Intencional: progressão, decisão, validação.</p>
+  <div class="body"><p>Os grafismos comunicam onde a pessoa está, o que já foi validado e o que vem depois. Eles nunca são decoração: se um elemento não informa estado, sequência ou decisão, ele não entra.</p><p>As cinco fases não são submarcas. Todas usam o mesmo sistema — número, nome em caixa alta, estado.</p></div>
+</div>
+<svg class="abs" style="left:82.25mm;top:28mm;width:200.75mm;height:120mm;overflow:visible" viewBox="0 0 200.75 120">
+<line x1="18" y1="44" x2="182" y2="44" stroke="#171216" stroke-width=".35"/>
+<line x1="18" y1="44" x2="100" y2="44" stroke="#0F1F3B" stroke-width="1.1"/>
+<text x="18" y="22" text-anchor="middle" font-family="IBM Plex Mono" font-size="2.6" fill="#0F1F3B" letter-spacing=".2">01</text>
+<text x="18" y="28.5" text-anchor="middle" font-family="IBM Plex Sans" font-weight="500" font-size="3.3" letter-spacing=".55" fill="#171216">RASTREAR</text>
+<text x="18" y="57" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">Mapear a realidade</text><text x="18" y="60.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">como ela é.</text>
+<text x="59" y="22" text-anchor="middle" font-family="IBM Plex Mono" font-size="2.6" fill="#0F1F3B" letter-spacing=".2">02</text>
+<text x="59" y="28.5" text-anchor="middle" font-family="IBM Plex Sans" font-weight="500" font-size="3.3" letter-spacing=".55" fill="#171216">ESTANCAR</text>
+<text x="59" y="57" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">Interromper perdas</text><text x="59" y="60.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">e riscos imediatos.</text>
+<text x="100" y="22" text-anchor="middle" font-family="IBM Plex Mono" font-size="2.6" fill="#0F1F3B" letter-spacing=".2">03</text>
+<text x="100" y="28.5" text-anchor="middle" font-family="IBM Plex Sans" font-weight="500" font-size="3.3" letter-spacing=".55" fill="#171216">RECONSTRUIR</text>
+<text x="100" y="57" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">Reorganizar o que</text><text x="100" y="60.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">não se sustentou.</text>
+<text x="141" y="22" text-anchor="middle" font-family="IBM Plex Mono" font-size="2.6" fill="#0F1F3B" letter-spacing=".2">04</text>
+<text x="141" y="28.5" text-anchor="middle" font-family="IBM Plex Sans" font-weight="500" font-size="3.3" letter-spacing=".55" fill="#171216">CONSTRUIR</text>
+<text x="141" y="57" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">Estabelecer novas</text><text x="141" y="60.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">estruturas e rotinas.</text>
+<text x="182" y="22" text-anchor="middle" font-family="IBM Plex Mono" font-size="2.6" fill="#0F1F3B" letter-spacing=".2">05</text>
+<text x="182" y="28.5" text-anchor="middle" font-family="IBM Plex Sans" font-weight="500" font-size="3.3" letter-spacing=".55" fill="#171216">CONSOLIDAR</text>
+<text x="182" y="57" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">Sustentar resultados</text><text x="182" y="60.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="2.7" fill="rgba(23,18,22,.78)">com autonomia.</text>
+<circle cx="18" cy="44" r="4.2" fill="#0F1F3B"/><circle cx="59" cy="44" r="4.2" fill="#0F1F3B"/>
+<circle cx="100" cy="44" r="4.2" fill="#F5F0E8" stroke="#651B32" stroke-width="1.2"/><circle cx="100" cy="44" r="1.6" fill="#651B32"/>
+<circle cx="141" cy="44" r="4.2" fill="#F5F0E8" stroke="#0F1F3B" stroke-width=".5" stroke-dasharray="1.2 .9"/>
+<circle cx="182" cy="44" r="4.2" fill="#F5F0E8" stroke="#0F1F3B" stroke-width=".5" stroke-dasharray="1.2 .9"/>
+<path d="M38.5,40.6 L41.9,44 L38.5,47.4 L35.1,44 Z" fill="#B0894F" />
+<path d="M79.5,40.6 L82.9,44 L79.5,47.4 L76.1,44 Z" fill="#B0894F" />
+<path d="M120.5,40.6 L123.9,44 L120.5,47.4 L117.1,44 Z" fill="none" stroke="#B0894F" stroke-width=".45"/>
+<path d="M161.5,40.6 L164.9,44 L161.5,47.4 L158.1,44 Z" fill="none" stroke="#B0894F" stroke-width=".45"/>
+<rect x="108" y="42.4" width="3.2" height="3.2" fill="#171216"/>
+<path d="M99,37 C97,33 93,31.4 89,31.4" fill="none" stroke="#A35F6C" stroke-width=".45" stroke-linecap="round"/>
+<text x="62" y="32.6" font-family="Caveat" font-weight="500" font-size="5.6" fill="#A35F6C">você está aqui</text>
+<g transform="translate(0,82)">
+    <text x="0" y="0" font-family="IBM Plex Mono" font-size="3" fill="#0F1F3B" letter-spacing=".3">ESTADOS E MARCADORES</text>
+    <circle cx="4" cy="10" r="3.2" fill="#0F1F3B"/><text x="10" y="11.2" font-family="IBM Plex Sans" font-size="3.2" fill="#171216">Fase concluída</text>
+    <circle cx="52" cy="10" r="3.2" fill="#F5F0E8" stroke="#651B32" stroke-width="1"/><circle cx="52" cy="10" r="1.2" fill="#651B32"/><text x="58" y="11.2" font-family="IBM Plex Sans" font-size="3.2" fill="#171216">Fase atual</text>
+    <circle cx="96" cy="10" r="3.2" fill="#F5F0E8" stroke="#0F1F3B" stroke-width=".45" stroke-dasharray="1 .8"/><text x="102" y="11.2" font-family="IBM Plex Sans" font-size="3.2" fill="#171216">Fase futura</text>
+    <path d="M142,7 L145,10 L142,13 L139,10 Z" fill="#B0894F"/><text x="149" y="11.2" font-family="IBM Plex Sans" font-size="3.2" fill="#171216">Marco validado por Cah</text>
+    <path d="M4,21 L7,24 L4,27 L1,24 Z" fill="none" stroke="#B0894F" stroke-width=".45"/><text x="10" y="25.2" font-family="IBM Plex Sans" font-size="3.2" fill="#171216">Marco a validar</text>
+    <rect x="50.4" y="22.4" width="3.2" height="3.2" fill="#171216"/><text x="58" y="25.2" font-family="IBM Plex Sans" font-size="3.2" fill="#171216">Ponto de decisão</text>
+    <line x1="92" y1="24" x2="100" y2="24" stroke="#171216" stroke-width=".35"/><text x="102" y="25.2" font-family="IBM Plex Sans" font-size="3.2" fill="#171216">Percurso previsto</text>
+    <line x1="139" y1="24" x2="147" y2="24" stroke="#0F1F3B" stroke-width="1.1"/><text x="149" y="25.2" font-family="IBM Plex Sans" font-size="3.2" fill="#171216">Percurso realizado</text>
+  </g>
+</svg>
+<div class="abs" style="left:82.25mm;top:150mm;width:200.75mm;display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;border-top:.25mm solid rgba(23,18,22,.25);padding-top:3mm">
+  <p class="sm"><b>Progressão.</b> Sempre da esquerda para a direita, ou de cima para baixo. A linha realizada é mais espessa que a prevista.</p>
+  <p class="sm"><b>Validação.</b> O losango dourado é exclusivo da validação de Cah. Nenhum outro elemento usa dourado preenchido em diagramas.</p>
+  <p class="sm"><b>Intervenção.</b> A anotação manual indica a leitura humana do processo (“você está aqui”). Uma por diagrama.</p>
+</div>
+
+<!--PAGE id=biblioteca theme=light part="Parte II — Sistema visual" sec="11 · Biblioteca de elementos" foot="Elementos vetoriais. Ao produzir, use as medidas indicadas; não redesenhe."-->
+<div class="abs" style="left:14mm;top:24mm;width:269mm;display:flex;align-items:baseline;gap:6mm">
+  <span class="serif" style="font-weight:250;font-size:40pt;color:var(--vinho);line-height:1">11</span>
+  <span class="serif" style="font-size:22pt;font-weight:380">Biblioteca <em style="font-weight:340">de elementos.</em></span>
+  <span class="sm muted" style="margin-left:auto;width:96mm">Dez componentes formam toda a camada técnica e humana da identidade. Cada um tem uma função; nenhum é ornamental.</span>
+</div>
+<div class="abs" style="left:14mm;top:48mm;width:269mm;display:grid;grid-template-columns:repeat(5,1fr);gap:8mm 4mm">
+  <div><svg viewBox="0 0 50 24" style="width:100%;height:32mm;display:block;background:#FBF8F3" class="frame-line"><line x1="6" y1="12" x2="44" y2="12" stroke="#171216" stroke-opacity=".3" stroke-width=".35"/></svg><span class="k" style="margin-top:2mm">01 · Fio estrutural</span><p class="xs">0,25 pt · tinta 25%. Separa linhas de tabela e blocos.</p></div>
+  <div><svg viewBox="0 0 50 24" style="width:100%;height:32mm;display:block;background:#0F1F3B"><line x1="6" y1="12" x2="22" y2="12" stroke="#B0894F" stroke-width=".6"/></svg><span class="k" style="margin-top:2mm">02 · Fio dourado</span><p class="xs">0,5 pt · até 22 mm. Abre um bloco importante. Máx. 2 por página.</p></div>
+  <div><svg viewBox="0 0 50 24" style="width:100%;height:32mm;display:block;background:#FBF8F3" class="frame-line"><circle cx="13" cy="12" r="3.6" fill="#0F1F3B"/><circle cx="25" cy="12" r="3.6" fill="#F5F0E8" stroke="#651B32" stroke-width="1"/><circle cx="25" cy="12" r="1.3" fill="#651B32"/><circle cx="37" cy="12" r="3.6" fill="none" stroke="#0F1F3B" stroke-width=".45" stroke-dasharray="1 .8"/></svg><span class="k" style="margin-top:2mm">03 · Nó de fase</span><p class="xs">Concluída · atual · futura. Diâmetro 3–5 mm.</p></div>
+  <div><svg viewBox="0 0 50 24" style="width:100%;height:32mm;display:block;background:#FBF8F3" class="frame-line"><path d="M19,8 L23,12 L19,16 L15,12 Z" fill="#B0894F"/><path d="M33,8 L37,12 L33,16 L29,12 Z" fill="none" stroke="#B0894F" stroke-width=".5"/></svg><span class="k" style="margin-top:2mm">04 · Marco de validação</span><p class="xs">Preenchido: validado por Cah. Vazado: a validar.</p></div>
+  <div><svg viewBox="0 0 50 24" style="width:100%;height:32mm;display:block;background:#FBF8F3" class="frame-line"><line x1="6" y1="12" x2="44" y2="12" stroke="#171216" stroke-width=".35"/><rect x="23.2" y="10.2" width="3.6" height="3.6" fill="#171216"/><line x1="25" y1="13.8" x2="25" y2="20" stroke="#171216" stroke-width=".35" stroke-dasharray="1 .7"/></svg><span class="k" style="margin-top:2mm">05 · Ponto de decisão</span><p class="xs">Quadrado de 3 mm. Indica bifurcação ou critério.</p></div>
+  <div><svg viewBox="0 0 50 24" style="width:100%;height:32mm;display:block;background:#FBF8F3" class="frame-line"><line x1="8" y1="12" x2="40" y2="12" stroke="#171216" stroke-width=".35" marker-end="url(#arwT)"/><defs><marker id="arwT" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#171216" stroke-width="1"/></marker></defs></svg><span class="k" style="margin-top:2mm">06 · Seta de fluxo</span><p class="xs">Ponta aberta, fio 0,25 pt. Nunca setas cheias ou curvas decorativas.</p></div>
+  <div><div class="frame-line" style="height:32mm;background:#FBF8F3;padding:5mm 3mm"><span class="mono" style="color:var(--azul)">Fase 03 · Reconstruir</span><br><span class="mono" style="color:rgba(23,18,22,.45)">x 082 · y 024</span></div><span class="k" style="margin-top:2mm">07 · Rótulo técnico</span><p class="xs">Plex Mono 5,3–5,6 pt, caixa alta, +80. Identifica, não enfatiza.</p></div>
+  <div><svg viewBox="0 0 50 24" style="width:100%;height:32mm;display:block;background:#FBF8F3" class="frame-line"><path d="M6,15 C16,14 28,15.6 40,14.4" fill="none" stroke="#A35F6C" stroke-width=".6" stroke-linecap="round"/><ellipse cx="25" cy="9" rx="9" ry="3.6" fill="none" stroke="#A35F6C" stroke-width=".45" transform="rotate(-4 25 9)"/></svg><span class="k" style="margin-top:2mm">08 · Intervenção manual</span><p class="xs">Sublinhado, círculo, nota. Rosa profundo sobre claro; rosa antigo sobre escuro.</p></div>
+  <div><svg viewBox="0 0 50 24" style="width:100%;height:32mm;display:block;background:#0F1F3B"><g stroke="rgba(245,240,232,.55)" stroke-width=".3"><line x1="6" y1="6" x2="6" y2="9"/><line x1="13" y1="6" x2="13" y2="7.5"/><line x1="20" y1="6" x2="20" y2="9"/><line x1="27" y1="6" x2="27" y2="7.5"/><line x1="34" y1="6" x2="34" y2="9"/><line x1="41" y1="6" x2="41" y2="7.5"/></g><g stroke="rgba(245,240,232,.1)" stroke-width=".25"><line x1="6" y1="10" x2="6" y2="24"/><line x1="20" y1="10" x2="20" y2="24"/><line x1="34" y1="10" x2="34" y2="24"/></g></svg><span class="k" style="margin-top:2mm">09 · Régua de colunas</span><p class="xs">Marcas do grid no topo de capas e aberturas. Torna o método visível.</p></div>
+  <div><svg viewBox="0 0 50 24" style="width:100%;height:32mm;display:block;background:#FBF8F3" class="frame-line"><circle cx="25" cy="12" r="8" fill="#F5F0E8" stroke="#B0894F" stroke-width=".5"/><circle cx="25" cy="12" r="6.6" fill="none" stroke="#B0894F" stroke-width=".25" stroke-dasharray=".8 .6"/><text x="25" y="10.4" text-anchor="middle" font-family="IBM Plex Mono" font-size="1.9" fill="#B0894F" letter-spacing=".2">MÊS</text><text x="25" y="16" text-anchor="middle" font-family="Newsreader" font-size="6" fill="#651B32">1</text></svg><span class="k" style="margin-top:2mm">10 · Selo de jornada</span><p class="xs">Marca etapas da experiência SCALA. Anel dourado + número em vinho.</p></div>
+</div>
+<div class="abs" style="left:14mm;top:166mm;width:269mm;border-top:.25mm solid rgba(23,18,22,.25);padding-top:3mm;display:grid;grid-template-columns:repeat(3,1fr);gap:4mm">
+  <p class="sm"><b>Combinação.</b> Use elementos técnicos (01, 05, 06, 07, 09) para estruturar e elementos humanos (08) para comentar. Nunca o contrário.</p>
+  <p class="sm"><b>Densidade.</b> No máximo dois fios dourados e duas intervenções manuais por página.</p>
+  <p class="sm"><b>Integração.</b> Ver os elementos em uso nas páginas de aplicação (p. {{p:scala}} a {{p:mdi}}).</p>
+</div>
+
+<!--PAGE id=assinatura theme=light part="Parte II — Sistema visual" sec="11 · Assinatura nominativa" foot="Estudo de assinatura. Não é logotipo registrado. Ajuste fino de kerning e registro de marca: pendentes."-->
+<div class="abs intro">
+  <div class="n" style="font-size:40pt">Cah Cruz</div>
+  <h2>Assinatura <em>nominativa.</em></h2>
+  <p class="lead">A marca é o nome, escrito com precisão. Não há símbolo: a tipografia é a assinatura.</p>
+  <div style="margin:3mm 0 4mm"><span class="tag prop">Proposta</span> <span class="tag pend">Registro pendente</span></div>
+  <div class="tbl" style="--tc:21mm 1fr">
+    <div class="r"><b>Construção</b><span>Newsreader Light 300, opsz 72, tracking −25. Kerning óptico revisado manualmente na versão final.</span></div>
+    <div class="r"><b>Proteção</b><span>Área livre = altura do “C” (x) em todos os lados.</span></div>
+    <div class="r"><b>Mínimo</b><span>Impresso: 18 mm de largura. Tela: 96 px.</span></div>
+    <div class="r"><b>Versões</b><span>Horizontal (principal) · Empilhada (capas e formatos verticais) · Monograma (selos e avatares).</span></div>
+  </div>
+</div>
+<div class="abs" style="left:82.25mm;top:24mm;width:200.75mm;height:96mm;background:#FBF8F3" class="frame-line"></div>
+<div class="abs frame-line" style="left:82.25mm;top:24mm;width:200.75mm;height:96mm"></div>
+<div class="abs" style="left:120mm;top:48mm;width:126mm;height:46mm;border:.3mm dashed #A35F6C"></div>
+<div class="abs serif" style="left:138mm;top:57mm;font-weight:300;font-size:66pt;line-height:1;letter-spacing:-.025em;font-variation-settings:'opsz' 72">Cah Cruz</div>
+<div class="abs mono" style="left:120mm;top:44mm;color:#A35F6C">Área de proteção = x</div>
+<div class="abs" style="left:120mm;top:57mm;width:18mm;height:.25mm;background:#A35F6C"></div>
+<div class="abs mono" style="left:124mm;top:59mm;color:#A35F6C">x</div>
+<div class="abs mono" style="left:86mm;top:112mm;color:rgba(23,18,22,.55)">Versão horizontal · principal</div>
+
+<div class="abs" style="left:82.25mm;top:126mm;width:64.25mm;height:60mm;background:var(--azul);color:var(--creme);display:flex;align-items:center;justify-content:center"><div class="serif" style="font-weight:300;font-size:30pt;line-height:.92;letter-spacing:-.025em">Cah<br>Cruz</div></div>
+<div class="abs mono" style="left:84.25mm;top:180mm;color:rgba(245,240,232,.6)">Empilhada</div>
+<div class="abs" style="left:150.5mm;top:126mm;width:64.25mm;height:60mm;background:var(--creme);display:flex;align-items:center;justify-content:center" ><svg viewBox="0 0 40 40" style="width:30mm;height:30mm"><circle cx="20" cy="20" r="18" fill="none" stroke="#B0894F" stroke-width=".5"/><circle cx="20" cy="20" r="15.6" fill="none" stroke="#B0894F" stroke-width=".25" stroke-dasharray="1 .8"/><text x="20" y="25" text-anchor="middle" font-family="Newsreader" font-weight="300" font-size="14" letter-spacing="-.6" fill="#0F1F3B">CC</text></svg></div>
+<div class="abs frame-line" style="left:150.5mm;top:126mm;width:64.25mm;height:60mm"></div>
+<div class="abs mono" style="left:152.5mm;top:180mm;color:rgba(23,18,22,.55)">Monograma · estudo</div>
+<div class="abs" style="left:218.75mm;top:126mm;width:64.25mm;height:60mm;background:var(--vinho);color:var(--creme);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-left:8mm"><div class="gold-rule" style="width:12mm;margin-bottom:3mm"></div><div class="serif" style="font-weight:300;font-size:22pt;letter-spacing:-.02em;line-height:1">Cah Cruz</div><div class="serif" style="font-style:italic;font-size:9pt;color:var(--rosa);margin-top:2mm">Domínio Vivido</div></div>
+<div class="abs mono" style="left:220.75mm;top:180mm;color:rgba(245,240,232,.6)">Com território · assinatura de peças</div>
+
+<!--PAGE id=assinatura-usos theme=light part="Parte II — Sistema visual" sec="11 · Assinatura — cores e usos" foot="Sobre fotografia: aplicar apenas em área de espaço negativo planejado, com contraste ≥ 4,5 : 1."-->
+<div class="abs" style="left:14mm;top:24mm;width:269mm;display:flex;align-items:baseline;gap:6mm">
+  <span class="serif" style="font-weight:250;font-size:40pt;color:var(--vinho);line-height:1">11</span>
+  <span class="serif" style="font-size:22pt;font-weight:380">Cores <em style="font-weight:340">e usos da assinatura.</em></span>
+</div>
+<div class="abs" style="left:14mm;top:46mm;width:269mm;display:grid;grid-template-columns:repeat(4,1fr);gap:4mm">
+  <div><div style="height:40mm;background:var(--azul);display:flex;align-items:center;justify-content:center"><span class="serif" style="font-weight:300;font-size:24pt;letter-spacing:-.025em;color:var(--creme)">Cah Cruz</span></div><span class="k" style="margin-top:2mm">Creme sobre azul</span><p class="xs">Principal. Capas, institucional, interface.</p></div>
+  <div><div class="frame-line" style="height:40mm;background:var(--creme);display:flex;align-items:center;justify-content:center"><span class="serif" style="font-weight:300;font-size:24pt;letter-spacing:-.025em;color:var(--azul)">Cah Cruz</span></div><span class="k" style="margin-top:2mm">Azul sobre creme</span><p class="xs">Documentos, papelaria, páginas internas.</p></div>
+  <div><div style="height:40mm;background:var(--vinho);display:flex;align-items:center;justify-content:center"><span class="serif" style="font-weight:300;font-size:24pt;letter-spacing:-.025em;color:var(--creme)">Cah Cruz</span></div><span class="k" style="margin-top:2mm">Creme sobre vinho</span><p class="xs">Assinatura de peças, fechamento, propostas.</p></div>
+  <div><div class="frame-line" style="height:40mm;background:#fff;display:flex;align-items:center;justify-content:center"><span class="serif" style="font-weight:300;font-size:24pt;letter-spacing:-.025em;color:var(--tinta)">Cah Cruz</span></div><span class="k" style="margin-top:2mm">Tinta · 1 cor</span><p class="xs">Impressão monocromática, carimbos, fax de contrato.</p></div>
+</div>
+<div class="abs" style="left:14mm;top:112mm;width:269mm">
+  <span class="k" style="color:var(--vinho)">Usos incorretos</span>
+  <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:4mm">
+    <div><div class="frame-line" style="height:28mm;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden"><span class="serif" style="font-weight:300;font-size:18pt;color:var(--azul);transform:scaleX(1.45)">Cah Cruz</span><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.2mm">Distorcer proporções.</p></div>
+    <div><div class="frame-line" style="height:28mm;display:flex;align-items:center;justify-content:center;position:relative"><span class="serif" style="font-weight:300;font-size:18pt;color:transparent;-webkit-text-stroke:.25mm var(--azul)">Cah Cruz</span><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.2mm">Aplicar contorno.</p></div>
+    <div><div class="frame-line" style="height:28mm;display:flex;align-items:center;justify-content:center;position:relative"><span class="serif" style="font-weight:300;font-size:18pt;color:var(--azul);text-shadow:.8mm .8mm 1mm rgba(0,0,0,.45)">Cah Cruz</span><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.2mm">Sombras e efeitos.</p></div>
+    <div><div class="frame-line" style="height:28mm;display:flex;align-items:center;justify-content:center;position:relative;background:var(--creme)"><span class="serif" style="font-weight:300;font-size:18pt;color:var(--dourado)">Cah Cruz</span><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.2mm">Dourado sobre creme (2,83 : 1).</p></div>
+    <div><div style="height:28mm;display:flex;align-items:center;justify-content:center;position:relative;background:linear-gradient(120deg,#8B7766,#D9CBB8 45%,#5B6273)"><span class="serif" style="font-weight:300;font-size:18pt;color:var(--creme)">Cah Cruz</span><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.2mm">Sobre imagem sem contraste.</p></div>
+    <div><div class="frame-line" style="height:28mm;display:flex;align-items:center;justify-content:center;position:relative"><span class="serif" style="font-weight:300;font-size:18pt;color:var(--azul);transform:rotate(-12deg);font-style:italic">Cah Cruz</span><span class="no" style="position:absolute;right:1.4mm;top:1mm;font-size:8pt">✕</span></div><p class="xs" style="margin-top:1.2mm">Rotacionar ou trocar estilo.</p></div>
+  </div>
+</div>
+<div class="abs" style="left:14mm;top:164mm;width:269mm;border-top:.25mm solid rgba(23,18,22,.25);padding-top:3mm;display:grid;grid-template-columns:repeat(3,1fr);gap:4mm">
+  <p class="sm"><b>Uma assinatura por peça.</b> A marca-mãe aparece uma vez, na posição de assinatura: rodapé, capa ou fechamento.</p>
+  <p class="sm"><b>Endosso de produtos.</b> MDI, SCALA e Cah Cruz OS são assinados por Cah Cruz conforme a p. {{p:endosso}}.</p>
+  <p class="sm"><b>Arquivos.</b> Até o registro, usar os vetores do arquivo-fonte deste documento. Nunca redigitar o nome em outra fonte.</p>
+</div>

@@ -1,4 +1,6 @@
-# Cah Cruz — Brand Book · Etapa 1: Definição do Sistema
+# Cah Cruz — Brand Book · Especificações do sistema
+
+> **v1.0 (nov 2026):** Brand Book completo publicado em `output/CAH_CRUZ_BRAND_BOOK_V1.0.pdf` (40 pp.). Este arquivo reúne as especificações em texto e o histórico das decisões. Em caso de divergência, prevalece o PDF v1.0.
 
 > **v0.3:** Cah escolheu o azul **D · `#0F1F3B`** (Azul Governo, o mesmo do Cah Cruz OS) entre quatro opções. O `#183F7C` da v0.2 foi descartado por ser claro demais.
 

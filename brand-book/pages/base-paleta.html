@@ -1,0 +1,76 @@
+<section class="page pal">
+  <div class="abs mono hdr-l">Parte II — Sistema visual</div>
+  <div class="abs mono hdr-r">08 · Paleta cromática &nbsp;&nbsp;&nbsp; p. {{PG}}</div>
+  <div class="abs hdr-rule"></div>
+
+  <div class="abs secno">08</div>
+  <h1 class="abs title">Governo <em>vivo.</em></h1>
+  <p class="abs lead">Vinho assina. Azul estrutura. Creme sustenta. Rosa humaniza. Tinta garante a leitura.</p>
+  <p class="abs body">Cada cor tem uma função e só uma. O azul organiza: campos institucionais, sistema, interface. O vinho aparece pouco e sempre para assinar — números de seção, chamadas, a ação principal. O creme é o papel onde o pensamento acontece. O rosa é a mão da autora: entra pouco, e só quando revisa, aponta ou valida.</p>
+  <div class="abs origin">
+    <span class="k">Origem da decisão</span>
+    Base: direção <b>Governo Vivo</b> (estudo de 24 pins), com o azul definido pela Cah entre quatro opções (escolha: D).<br>
+    <span class="sw" style="background:#13376B"></span>referência inicial (ebook): <b>#13376B</b><br>
+    <span class="sw" style="background:#0F1F3B"></span>azul escolhido: <b>#0F1F3B</b> — o mesmo azul que o Cah Cruz OS já usa.<br>
+    <span style="color:var(--vinho)">Validar contra a peça impressa física, não contra a tela.</span>
+  </div>
+
+  <!-- campos cromáticos: c4–c6 · c7–c8 · c9–c10 · c11 · c12 -->
+  <div class="f" style="left:82.25mm; width:64.25mm; background:var(--azul); color:var(--creme);">
+    <span class="pct" style="color:rgba(245,240,232,.7)">25% · sistema</span>
+    <div style="width:22mm;height:.3mm;background:var(--dourado);margin-bottom:3mm"></div><div class="nm">Azul Governo</div>
+    <div class="role">Sistema · estrutura · institucional</div>
+    <div class="codes">HEX #0F1F3B<br>RGB 15 · 31 · 59<br>CMYK ≈ 100 · 85 · 40 · 50*</div>
+  </div>
+  <div class="abs hand note-az">azul escolhido ↘<br>conferir no impresso</div>
+  <div class="f" style="left:150.5mm; width:41.5mm; background:var(--vinho); color:var(--creme);">
+    <span class="pct" style="color:rgba(245,240,232,.7)">8% · assinatura</span>
+    <div class="nm">Vinho</div>
+    <div class="role">Assinatura · ênfase</div>
+    <div class="codes">HEX #651B32<br>RGB 101 · 27 · 50<br>CMYK ≈ 30 · 95 · 60 · 40*</div>
+  </div>
+  <div class="f" style="left:196mm; width:41.5mm; background:var(--creme); color:var(--tinta); outline:.25mm solid rgba(23,18,22,.22); outline-offset:-.25mm;">
+    <span class="pct" style="color:rgba(23,18,22,.6)">50% · campo</span>
+    <div class="nm">Creme</div>
+    <div class="role">Campo · leitura · papel</div>
+    <div class="codes">HEX #F5F0E8<br>RGB 245 · 240 · 232<br>CMYK ≈ 3 · 4 · 8 · 0*</div>
+  </div>
+  <div class="f" style="left:241.5mm; width:18.75mm; background:var(--rosa); color:var(--tinta); padding:2.4mm;">
+    <span class="pct" style="left:2.4mm; color:rgba(23,18,22,.7)">5%</span>
+    <div class="nm sm">Rosa<br>antigo</div>
+    <div class="role" style="letter-spacing:.08em">Humani&shy;dade</div>
+    <div class="codes" style="font-size:4.6pt">#C98F9A<br>201·143·154<br>≈15·50·25·0*</div>
+  </div>
+  <div class="f" style="left:264.25mm; width:18.75mm; background:var(--tinta); color:var(--creme); padding:2.4mm;">
+    <span class="pct" style="left:2.4mm; color:rgba(245,240,232,.7)">12%</span>
+    <div class="nm sm">Tinta</div>
+    <div class="role" style="letter-spacing:.08em">Legibi&shy;lidade</div>
+    <div class="codes" style="font-size:4.6pt">#171216<br>23·18·22<br>≈70·70·60·85*</div>
+  </div>
+
+  <!-- matriz de contraste -->
+  <div class="abs mx">
+    <span class="k">Contraste WCAG 2.1 · combinações</span>
+    <div class="r"><span><span class="chip" style="background:var(--creme);color:var(--tinta);outline:.2mm solid rgba(23,18,22,.2)">Aa</span></span><span class="ratio">16,32 : 1</span><span class="ratio ok">AAA</span><span>Tinta sobre creme — texto corrido, padrão de leitura.</span></div>
+    <div class="r"><span><span class="chip" style="background:var(--vinho);color:var(--creme)">Aa</span></span><span class="ratio">10,54 : 1</span><span class="ratio ok">AAA</span><span>Creme sobre vinho — chamadas, botões de ação principal.</span></div>
+    <div class="r"><span><span class="chip" style="background:var(--azul);color:var(--creme)">Aa</span></span><span class="ratio">14,47 : 1</span><span class="ratio ok">AAA</span><span>Creme sobre azul — campos institucionais, capas.</span></div>
+    <div class="r"><span><span class="chip" style="background:var(--azul);color:var(--rosa)">Aa</span></span><span class="ratio">6,16 : 1</span><span class="ratio ok">AA</span><span>Rosa sobre azul — notas manuscritas, destaques e detalhes.</span></div>
+    <div class="r"><span><span class="chip" style="background:var(--azul);color:var(--dourado)">Aa</span></span><span class="ratio">5,11 : 1</span><span class="ratio ok">AA</span><span>Dourado sobre azul — fios, selos, números de marco. Nunca texto corrido.</span></div>
+    <div class="r"><span><span class="chip" style="background:var(--creme);color:var(--rosa-profundo);outline:.2mm solid rgba(23,18,22,.2)">Aa</span></span><span class="ratio">4,20 : 1</span><span class="ratio lim">AA grande</span><span>Rosa profundo sobre creme — anotações sobre papel.</span></div>
+    <div class="r"><span><span class="chip" style="background:var(--creme);color:var(--rosa);outline:.2mm solid rgba(23,18,22,.2)">Aa</span></span><span class="ratio">2,35 : 1</span><span class="ratio no">PROIBIDO</span><span>Rosa sobre creme — nunca para texto; só superfícies e fios.</span></div>
+    <div class="r"><span><span class="chip" style="background:var(--azul);color:var(--vinho)">Aa</span></span><span class="ratio">1,37 : 1</span><span class="ratio no">PROIBIDO</span><span>Vinho sobre azul — só justaposição de campos, nunca texto.</span></div>
+  </div>
+
+  <div class="abs der">
+    <span class="k">Tons derivados</span>
+    <div class="d"><i style="background:var(--dourado)"></i><span><b>Dourado detalhe</b> #B0894F<br>fios, selos, hot stamping · ≤ 2%</span></div>
+    <div class="d"><i style="background:var(--rosa-profundo)"></i><span><b>Rosa profundo</b> #A35F6C<br>intervenção sobre creme</span></div>
+    <div class="d"><i style="background:var(--creme-sombra)"></i><span><b>Creme sombra</b> #E4DCCF<br>fios e divisórias</span></div>
+  </div>
+  <div class="abs prop">
+    <span class="k">Proporção de área</span>
+    <div class="bar"><i style="flex:48;background:var(--creme)"></i><i style="flex:25;background:var(--azul)"></i><i style="flex:12;background:var(--tinta)"></i><i style="flex:8;background:var(--vinho)"></i><i style="flex:5;background:var(--rosa)"></i><i style="flex:2;background:var(--dourado)"></i></div>
+  </div>
+
+  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v1.0 · paleta aprovada · azul, vinho e dourado a conferir em prova impressa</span><span>* CMYK estimado — converter com perfil ICC FOGRA39 e aprovar em prova física.</span></div>
+</section>

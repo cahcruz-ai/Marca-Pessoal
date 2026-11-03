@@ -1,0 +1,110 @@
+/* ==========================================================
+   CAH CRUZ — BRAND BOOK v1.0 · componentes editoriais
+   Coordenadas de coluna (mm): c1 14 · c2 36.75 · c3 59.5 · c4 82.25 · c5 105 · c6 127.75
+   c7 150.5 · c8 173.25 · c9 196 · c10 218.75 · c11 241.5 · c12 264.25
+   Larguras: 1=18.75 2=41.5 3=64.25 4=87 5=109.75 6=132.5 7=155.25 8=178 9=200.75 12=269
+   ========================================================== */
+
+/* temas de página */
+.bk.light{ background:var(--creme); color:var(--tinta); }
+.bk.dark { background:var(--azul);  color:var(--creme); }
+.bk.wine { background:var(--vinho); color:var(--creme); }
+
+/* cabeçalho / rodapé automáticos */
+.bk-hl{ left:14mm; top:12mm; }
+.bk-hr{ left:150mm; top:12mm; width:133mm; text-align:right; }
+.bk-rule{ left:14mm; top:18.6mm; width:269mm; height:.25mm; }
+.bk-ft{ left:14mm; top:197.6mm; width:269mm; display:flex; justify-content:space-between; gap:10mm; }
+.light .bk-hl,.light .bk-hr{ color:rgba(23,18,22,.62); }  .light .bk-rule{ background:rgba(23,18,22,.25); } .light .bk-ft{ color:rgba(23,18,22,.55); }
+.dark .bk-hl,.dark .bk-hr,.wine .bk-hl,.wine .bk-hr{ color:rgba(245,240,232,.62); }
+.dark .bk-rule,.wine .bk-rule{ background:rgba(245,240,232,.22); }
+.dark .bk-ft,.wine .bk-ft{ color:rgba(245,240,232,.5); }
+.grain-full{ left:0; top:0; width:297mm; height:210mm; background:url("grain.png") 0 0/14mm 14mm repeat; opacity:.5; mix-blend-mode:soft-light; pointer-events:none; }
+
+/* bloco de introdução (coluna c1–c3) */
+.intro{ left:14mm; top:23mm; width:64.25mm; }
+.intro .n{ font-family:var(--f-serif); font-weight:250; font-size:58pt; line-height:1; letter-spacing:-.02em; color:var(--vinho); margin-left:-1.4mm; font-variation-settings:"opsz" 72; }
+.dark .intro .n,.wine .intro .n{ color:var(--rosa); }
+.intro h2{ font-family:var(--f-serif); font-weight:380; font-size:25pt; line-height:1.02; letter-spacing:-.012em; margin:5mm 0 5mm; }
+.intro h2 em,.h-display em{ font-style:italic; font-weight:340; }
+.intro .lead{ font-family:var(--f-serif); font-size:10.2pt; line-height:1.3; margin-bottom:4mm; }
+.intro .body,.body{ font-size:6.9pt; line-height:1.55; }
+.light .intro .body,.light .body{ color:rgba(23,18,22,.86); }
+.dark .body,.wine .body{ color:rgba(245,240,232,.86); }
+.intro .body p+p{ margin-top:2mm; }
+
+/* tipografia utilitária */
+.serif{ font-family:var(--f-serif); }
+.k{ font-family:var(--f-mono); font-size:5.3pt; letter-spacing:.09em; text-transform:uppercase; display:block; margin-bottom:1.6mm; color:var(--azul); }
+.dark .k,.wine .k{ color:var(--dourado); }
+.h3{ font-family:var(--f-serif); font-size:13pt; line-height:1.15; font-weight:400; margin-bottom:2mm; }
+.h4{ font-family:var(--f-serif); font-size:10pt; line-height:1.2; font-weight:500; margin-bottom:1.2mm; }
+.sm{ font-size:6.2pt; line-height:1.5; }
+.xs{ font-size:5.6pt; line-height:1.45; }
+.muted{ opacity:.7; }
+.gold-rule{ height:.3mm; background:var(--dourado); }
+.flow > * + *{ margin-top:2.4mm; }
+
+/* tabelas de especificação */
+.tbl .r{ display:grid; grid-template-columns:var(--tc, 22mm 1fr); gap:3mm; padding:1.4mm 0; border-top:.2mm solid rgba(23,18,22,.2); align-items:baseline; font-size:6.3pt; line-height:1.42; }
+.tbl .r:last-child{ border-bottom:.2mm solid rgba(23,18,22,.2); }
+.dark .tbl .r,.wine .tbl .r{ border-color:rgba(245,240,232,.2); }
+.tbl .r > b:first-child{ font-family:var(--f-mono); font-weight:400; font-size:5.3pt; letter-spacing:.08em; text-transform:uppercase; color:var(--azul); }
+.dark .tbl .r > b:first-child,.wine .tbl .r > b:first-child{ color:var(--dourado); }
+
+/* status */
+.tag{ display:inline-block; font-family:var(--f-mono); font-size:4.9pt; letter-spacing:.1em; text-transform:uppercase; padding:.6mm 1.4mm; border:.2mm solid currentColor; line-height:1.2; }
+.tag.ok{ color:#2F5D3A; } .tag.pend{ color:#8A5A12; } .tag.prop{ color:var(--vinho); }
+.dark .tag.prop,.wine .tag.prop{ color:var(--rosa); }
+.yes,.no{ font-family:var(--f-mono); font-size:5.2pt; letter-spacing:.1em; }
+.yes{ color:#2F5D3A; } .no{ color:var(--vinho); }
+
+/* cartões de exemplo */
+.card{ position:absolute; overflow:hidden; }
+.frame-line{ outline:.2mm solid rgba(23,18,22,.18); outline-offset:-.2mm; }
+.shadow{ box-shadow:0 1.2mm 3mm rgba(23,18,22,.18), 0 .2mm .5mm rgba(23,18,22,.12); }
+.caption{ position:absolute; font-size:5.8pt; line-height:1.42; }
+.caption b{ display:block; font-family:var(--f-mono); font-weight:500; font-size:5.2pt; letter-spacing:.09em; text-transform:uppercase; color:var(--azul); margin-bottom:.4mm; }
+.dark .caption b{ color:var(--dourado); }
+
+/* divisória de parte */
+.divider .num{ position:absolute; left:12mm; top:30mm; font-family:var(--f-serif); font-weight:250; font-size:200pt; line-height:.8; letter-spacing:-.04em; font-variation-settings:"opsz" 72; }
+.divider .ttl{ position:absolute; left:173.25mm; top:120mm; width:110mm; font-family:var(--f-serif); font-weight:340; font-size:34pt; line-height:1.02; letter-spacing:-.015em; }
+.divider .ttl em{ font-style:italic; }
+.divider .lst{ position:absolute; left:173.25mm; top:160mm; width:110mm; }
+.divider .lst div{ display:grid; grid-template-columns:12mm 1fr 10mm; padding:1.3mm 0; border-top:.2mm solid rgba(245,240,232,.22); font-size:6.6pt; }
+.divider .lst div:last-child{ border-bottom:.2mm solid rgba(245,240,232,.22); }
+.divider .lst i{ font-style:normal; font-family:var(--f-mono); font-size:5.4pt; color:var(--dourado); letter-spacing:.08em; padding-top:.4mm; }
+.divider .lst span:last-child{ text-align:right; font-family:var(--f-mono); font-size:5.4pt; opacity:.7; }
+.divider .pl{ position:absolute; left:14mm; top:14mm; }
+
+/* "É / Não é" */
+.vs .row{ display:grid; grid-template-columns:1fr 1fr; gap:4mm; padding:2.2mm 0; border-top:.2mm solid rgba(23,18,22,.2); }
+.vs .row:last-child{ border-bottom:.2mm solid rgba(23,18,22,.2); }
+.vs .not{ font-family:var(--f-serif); font-size:10pt; line-height:1.25; color:rgba(23,18,22,.5); text-decoration:line-through; text-decoration-color:var(--rosa-profundo); text-decoration-thickness:.25mm; }
+.vs .is{ font-family:var(--f-serif); font-size:10pt; line-height:1.25; }
+
+/* fases do MDI */
+.phase-dot{ fill:var(--creme); stroke:var(--azul); }
+
+/* interface (Cah Cruz OS) */
+.ui{ font-family:var(--f-sans); color:var(--tinta); background:#FBF8F3; }
+.ui .side{ position:absolute; left:0; top:0; bottom:0; width:30%; background:var(--azul); color:var(--creme); padding:4mm 3.2mm; }
+.ui .main{ position:absolute; left:30%; right:0; top:0; bottom:0; padding:4mm 5mm; }
+.ui .nav{ font-size:5.6pt; padding:1.3mm 1.6mm; margin:.4mm 0; border-radius:.8mm; color:rgba(245,240,232,.82); }
+.ui .nav.on{ background:rgba(245,240,232,.1); color:var(--creme); outline:.2mm solid rgba(245,240,232,.18); }
+.ui .navk{ font-family:var(--f-mono); font-size:4.4pt; letter-spacing:.12em; color:rgba(245,240,232,.5); margin:3mm 0 1mm 1.6mm; text-transform:uppercase; }
+.ui .task{ display:grid; grid-template-columns:5mm 1fr auto; align-items:center; padding:2mm 0; border-top:.2mm solid rgba(23,18,22,.12); font-size:6pt; }
+.ui .st{ font-family:var(--f-mono); font-size:4.6pt; letter-spacing:.06em; text-transform:uppercase; text-align:right; }
+.ui .btn{ display:inline-block; font-size:5.4pt; font-weight:500; padding:1.5mm 2.6mm; border-radius:.6mm; }
+.ui .btn.pri{ background:var(--vinho); color:var(--creme); }
+.ui .btn.sec{ border:.25mm solid rgba(23,18,22,.35); color:var(--tinta); }
+
+/* miniaturas de páginas/peças */
+.mini{ position:absolute; overflow:hidden; }
+.mk{ font-family:var(--f-mono); font-size:3.6pt; letter-spacing:.1em; text-transform:uppercase; }
+
+/* matriz de cores */
+.swm{ display:grid; grid-template-columns:repeat(5,1fr); gap:2mm; }
+.swm > div{ height:21mm; padding:2mm; font-family:var(--f-serif); font-size:12pt; line-height:1; position:relative; }
+.swm > div small{ position:absolute; left:2mm; bottom:1.6mm; font-family:var(--f-mono); font-size:4.6pt; letter-spacing:.06em; }
