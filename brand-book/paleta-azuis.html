@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cah Cruz — Escolha do azul</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<style>
+.board{ background:var(--creme); padding:12mm 14mm; }
+.hd{ display:flex; justify-content:space-between; align-items:flex-end; border-bottom:.25mm solid rgba(23,18,22,.25); padding-bottom:3mm; }
+.hd h1{ font-family:var(--f-serif); font-weight:380; font-size:24pt; line-height:1; letter-spacing:-.01em; }
+.hd h1 em{ font-style:italic; font-weight:340; }
+.hd p{ font-size:7pt; line-height:1.5; max-width:120mm; text-align:right; color:rgba(23,18,22,.75); }
+.grid{ display:grid; grid-template-columns:repeat(5,1fr); gap:4mm; margin-top:6mm; }
+.card{ display:flex; flex-direction:column; }
+.field{ height:112mm; padding:4mm; display:flex; flex-direction:column; justify-content:space-between; color:var(--creme); position:relative; }
+.tag{ font-family:var(--f-mono); font-size:5.6pt; letter-spacing:.1em; text-transform:uppercase; opacity:.8; }
+.name{ font-family:var(--f-serif); font-weight:300; font-size:30pt; line-height:.92; letter-spacing:-.02em; }
+.note{ font-family:var(--f-hand); font-weight:500; font-size:13pt; color:var(--rosa); transform:rotate(-3deg); margin:1mm 0 2mm; }
+.btn{ display:inline-block; background:var(--vinho); color:var(--creme); font-size:6.4pt; font-weight:500; padding:1.6mm 3mm; align-self:flex-start; }
+.strip{ display:grid; grid-template-columns:2fr 2fr 1fr 1fr; height:9mm; }
+.strip i{ display:block; }
+.meta{ padding-top:2.4mm; }
+.meta .ttl{ font-family:var(--f-serif); font-size:11pt; line-height:1.1; }
+.meta .hex{ font-family:var(--f-mono); font-size:7.4pt; letter-spacing:.04em; margin:1mm 0; }
+.meta .src{ font-size:6pt; line-height:1.45; color:rgba(23,18,22,.72); }
+.meta .cr{ font-family:var(--f-mono); font-size:5.4pt; letter-spacing:.05em; color:var(--azul); margin-top:1.2mm; }
+.rej .field::after{ content:"DESCARTADO · CLARO DEMAIS"; position:absolute; left:4mm; top:9mm; font-family:var(--f-mono); font-size:5.4pt; letter-spacing:.1em; background:var(--creme); color:var(--vinho); padding:.8mm 1.4mm; }
+.rej .meta{ opacity:.6; }
+.foot{ margin-top:5mm; display:flex; justify-content:space-between; font-family:var(--f-mono); font-size:5.4pt; letter-spacing:.08em; text-transform:uppercase; color:rgba(23,18,22,.55); }
+.legend{ display:flex; gap:4mm; margin-top:4mm; font-size:6pt; color:rgba(23,18,22,.75); align-items:center; }
+.legend i{ display:inline-block; width:3.4mm; height:3.4mm; vertical-align:-.8mm; margin-right:1mm; outline:.2mm solid rgba(23,18,22,.2); }
+</style>
+</head>
+<body>
+<section class="page board">
+  <div class="hd">
+    <h1>Qual é <em>o azul?</em></h1>
+    <p>Cinco azuis, do mais claro ao mais profundo, cada um aplicado com o restante da paleta Governo Vivo (vinho, creme, rosa antigo, tinta). As cores vêm de amostras das suas referências. Escolha uma letra ou peça um ajuste entre duas.</p>
+  </div>
+
+  <div class="grid" id="g"></div>
+
+  <div class="legend">
+    <span><i style="background:#651B32"></i>Vinho #651B32</span>
+    <span><i style="background:#F5F0E8"></i>Creme #F5F0E8</span>
+    <span><i style="background:#C98F9A"></i>Rosa antigo #C98F9A</span>
+    <span><i style="background:#171216"></i>Tinta #171216</span>
+  </div>
+  <div class="foot"><span>Cah Cruz · Brand Book · escolha do azul · v0.3</span><span>Cores de tela variam: confirme também em uma prova impressa.</span></div>
+</section>
+
+<script>
+const opts = [
+  { id:'—', hex:'#183F7C', ttl:'Versão v0.2', src:'Clareado a partir da foto. Descartado.', rej:true },
+  { id:'A', hex:'#13376B', ttl:'Ebook — tom médio', src:'Mediana da capa do ebook na foto.' },
+  { id:'B', hex:'#142E5C', ttl:'Ebook — tom profundo', src:'Áreas sombreadas da capa do ebook.' },
+  { id:'C', hex:'#112648', ttl:'Marinho profundo', src:'Intermediário entre o ebook e o Cah Cruz OS.' },
+  { id:'D', hex:'#0F1F3B', ttl:'Azul do Cah Cruz OS', src:'Barra lateral da plataforma atual.' },
+];
+function lum(h){ return [1,3,5].map(i=>parseInt(h.substr(i,2),16)/255).map(c=>c<=.04045?c/12.92:((c+.055)/1.055)**2.4).reduce((a,c,i)=>a+c*[.2126,.7152,.0722][i],0); }
+function cr(a,b){ const [x,y]=[lum(a),lum(b)].sort((p,q)=>q-p); return ((x+.05)/(y+.05)).toFixed(2).replace('.',','); }
+document.getElementById('g').innerHTML = opts.map(o=>`
+  <div class="card ${o.rej?'rej':''}">
+    <div class="field" style="background:${o.hex}">
+      <span class="tag">Opção ${o.id}</span>
+      <div><div class="name">Cah<br>Cruz</div><div class="note">método em ação</div><span class="btn">Abrir Mapa do Caos</span></div>
+    </div>
+    <div class="strip"><i style="background:#651B32"></i><i style="background:#F5F0E8;outline:.2mm solid rgba(23,18,22,.15);outline-offset:-.2mm"></i><i style="background:#C98F9A"></i><i style="background:#171216"></i></div>
+    <div class="meta">
+      <div class="ttl">${o.id==='—'?'':o.id+' · '}${o.ttl}</div>
+      <div class="hex">${o.hex.toUpperCase()}</div>
+      <div class="src">${o.src}</div>
+      <div class="cr">Creme sobre ele ${cr(o.hex,'#F5F0E8')}:1 · Rosa ${cr(o.hex,'#C98F9A')}:1 · Vinho ${cr(o.hex,'#651B32')}:1</div>
+    </div>
+  </div>`).join('');
+</script>
+</body>
+</html>
