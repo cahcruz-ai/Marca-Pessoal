@@ -12,26 +12,19 @@ import re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 P = ROOT / 'pages'
-VERSION = 'v1.0'
+VERSION = 'V0.6'
 
 ORDER = [
     ('base', 'base-capa.html', 'capa'),
-    ('frag', '01-abertura.html', None),
-    ('frag', '02-parte1.html', None),
+    ('frag', 'v-a-abertura.html', None),
     ('base', 'base-mf1.html', 'manifesto'),
     ('base', 'base-mf2.html', 'manifesto-2'),
     ('base', 'base-mf3.html', 'manifesto-3'),
-    ('frag', '03-territorio.html', None),
-    ('frag', '04-parte2.html', None),
-    ('base', 'base-paleta.html', 'paleta'),
-    ('frag', '05-sistema.html', None),
-    ('frag', '06-parte3.html', None),
-    ('base', 'base-foto.html', 'fotografia'),
-    ('frag', '07-arte.html', None),
-    ('frag', '08-parte4.html', None),
-    ('frag', '09-aplicacoes.html', None),
-    ('frag', '10-parte5.html', None),
-    ('frag', '11-governanca.html', None),
+    ('frag', 'v-b-parte1.html', None),
+    ('frag', 'v-c-parte2.html', None),
+    ('frag', 'v-d-parte3.html', None),
+    ('frag', 'v-e-parte4.html', None),
+    ('frag', 'v-f-parte5.html', None),
 ]
 
 ATTR = re.compile(r'(\w+)=(?:"([^"]*)"|(\S+))')
@@ -88,6 +81,7 @@ def main():
 <link rel="stylesheet" href="assets/tokens.css">
 <link rel="stylesheet" href="assets/book-base.css">
 <link rel="stylesheet" href="assets/book.css">
+<link rel="stylesheet" href="assets/v06.css">
 </head><body>
 {defs}
 {html}

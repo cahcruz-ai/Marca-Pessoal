@@ -1,0 +1,68 @@
+/* ==========================================================
+   CAH CRUZ — BRAND BOOK V0.6 · Edição de Direção
+   Escala tipográfica do manuscrito V0.6 (pontos de partida):
+   H1 48–72 · H2 30–42 · H3 21–27 (EB Garamond) · H4 13–16 · H5 10–12 · H6 8–9 (Lato)
+   Corpo 10,5–12 · Legenda 8,5–9,5
+   ========================================================== */
+
+/* níveis */
+.h1{ font-family:var(--f-serif); font-weight:400; font-size:60pt; line-height:1; letter-spacing:-.015em; }
+.h2{ font-family:var(--f-serif); font-weight:400; font-size:30pt; line-height:1.06; letter-spacing:-.008em; }
+.h2 em,.h1 em,.h3 em{ font-style:italic; }
+.h3{ font-family:var(--f-serif); font-weight:400; font-size:21pt; line-height:1.12; }
+.h4{ font-family:var(--f-sans); font-weight:700; font-size:13pt; line-height:1.2; margin:0 0 1.4mm; }
+.h5{ font-family:var(--f-sans); font-weight:700; font-size:10.5pt; line-height:1.25; }
+.h6,.k{ font-family:var(--f-sans); font-weight:700; font-size:8pt; line-height:1.2; letter-spacing:.12em; text-transform:uppercase; color:var(--azul); display:block; margin-bottom:2mm; }
+.dark .h6,.dark .k,.wine .h6,.wine .k{ color:var(--rosa); }
+.p,.body{ font-family:var(--f-sans); font-size:10.5pt; line-height:1.45; }
+.light .p,.light .body{ color:rgba(23,18,22,.9); }
+.dark .p,.wine .p{ color:rgba(245,240,232,.9); }
+.p + .p{ margin-top:2.4mm; }
+.cap,.sm{ font-size:9pt; line-height:1.35; }
+.xs{ font-size:8.5pt; line-height:1.3; }
+.quote{ font-family:var(--f-serif); font-style:italic; font-size:16pt; line-height:1.25; }
+.lead{ font-family:var(--f-serif); font-size:15pt; line-height:1.3; }
+.serif{ font-family:var(--f-serif); }
+
+/* cabeçalho / rodapé */
+.bk-hl,.bk-hr,.bk-ft{ font-size:6.6pt; }
+.bk-ft span:last-child{ text-align:right; max-width:190mm; text-transform:none; letter-spacing:.02em; font-weight:400; font-style:italic; font-size:7.6pt; }
+
+/* blocos */
+.eyebrow{ left:14mm; top:24mm; }
+.title{ left:14mm; top:31mm; }
+.col{ position:absolute; }
+.rule{ height:.25mm; background:rgba(23,18,22,.28); }
+.dark .rule,.wine .rule{ background:rgba(245,240,232,.25); }
+.def{ display:grid; grid-template-columns:var(--dc, 36mm 1fr); gap:4mm; padding:2.2mm 0; border-top:.2mm solid rgba(23,18,22,.22); align-items:baseline; }
+.def:last-child{ border-bottom:.2mm solid rgba(23,18,22,.22); }
+.dark .def,.wine .def{ border-color:rgba(245,240,232,.22); }
+.def > :first-child{ font-family:var(--f-sans); font-weight:700; font-size:10pt; line-height:1.25; }
+.def > :last-child{ font-size:10pt; line-height:1.4; }
+.tbl .r{ font-size:9pt; line-height:1.38; padding:1.8mm 0; }
+.tbl .r > b:first-child{ font-family:var(--f-sans); font-weight:700; font-size:7.4pt; letter-spacing:.1em; }
+.caption{ font-size:8.5pt; line-height:1.3; }
+.caption b{ font-family:var(--f-sans); font-weight:700; font-size:7.4pt; letter-spacing:.1em; }
+.mk{ font-family:var(--f-sans); font-weight:700; font-size:4.2pt; letter-spacing:.1em; }
+
+/* quatro classes de decisão */
+.st{ display:inline-block; font-family:var(--f-sans); font-weight:700; font-size:6.6pt; letter-spacing:.1em; text-transform:uppercase; padding:.7mm 1.8mm; line-height:1.2; vertical-align:middle; }
+.st.apr{ background:var(--azul); color:var(--creme); border:.25mm solid var(--azul); }
+.st.pro{ color:var(--vinho); border:.25mm solid var(--vinho); }
+.st.res{ color:rgba(23,18,22,.75); border:.25mm dashed rgba(23,18,22,.6); }
+.st.ref{ color:var(--azul); border:.25mm dotted var(--azul); font-style:italic; }
+.dark .st.pro,.wine .st.pro{ color:var(--rosa); border-color:var(--rosa); }
+.dark .st.apr{ background:var(--creme); color:var(--azul); border-color:var(--creme); }
+
+/* divisória de parte (V0.6) */
+.divider .num{ font-weight:400; font-size:180pt; }
+.divider .ttl{ font-weight:400; }
+.divider .lst div{ font-size:8.6pt; }
+.divider .lst i{ color:var(--rosa); font-size:7.4pt; font-family:var(--f-sans); font-weight:700; }
+.divider .lst span:last-child{ font-family:var(--f-sans); font-weight:700; font-size:7.4pt; }
+
+/* cartão de conteúdo */
+.panel{ background:#FBF8F3; box-shadow:inset 0 0 0 .2mm rgba(23,18,22,.16); padding:5mm; }
+.panel.blue{ background:var(--azul); color:var(--creme); box-shadow:none; }
+.panel.wine{ background:var(--vinho); color:var(--creme); box-shadow:none; }
+.label-study{ font-family:var(--f-sans); font-weight:700; font-size:6.4pt; letter-spacing:.1em; text-transform:uppercase; color:var(--vinho); }

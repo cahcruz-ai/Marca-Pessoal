@@ -10,15 +10,15 @@
 .cover .name{ left:0; top:0; width:297mm; height:210mm; pointer-events:none; }
 .cover .name .w{ position:absolute; font-family:var(--f-serif); font-weight:300; font-size:212pt; line-height:1; letter-spacing:-.025em; white-space:nowrap; font-variation-settings:"opsz" 72; }
 .cover .name .w1{ left:11.4mm; top:47mm; }
-.cover .name .w2{ left:56.6mm; top:103mm; }
+.cover .name .w2{ left:66mm; top:103mm; }
 .cover .layer-a{ position:absolute; inset:0; color:var(--creme); clip-path:inset(0 103mm 0 0); }
 .cover .layer-b{ position:absolute; inset:0; color:var(--azul); clip-path:inset(0 0 0 194mm); }
 
 .cover .on-dark{ color:rgba(245,240,232,.78); }
 .cover .thesis{ left:14mm; top:22mm; width:86mm; font-family:var(--f-serif); font-style:italic; font-weight:350; font-size:9.6pt; line-height:1.3; color:rgba(245,240,232,.82); }
-.cover .terr-label{ left:14mm; top:181.6mm; }
-.cover .terr{ left:59.5mm; top:176mm; font-family:var(--f-serif); font-style:italic; font-weight:350; font-size:25pt; line-height:1; color:var(--creme); letter-spacing:-.005em; }
-.cover .uline{ left:58mm; top:186.4mm; width:62mm; height:6mm; overflow:visible; }
+.cover .terr-label{ left:14mm; top:178mm; }
+.cover .terr{ left:59.5mm; top:172mm; font-family:var(--f-serif); font-style:italic; font-weight:350; font-size:25pt; line-height:1; color:var(--creme); letter-spacing:-.005em; }
+.cover .uline{ left:58mm; top:182.6mm; width:62mm; height:6mm; overflow:visible; }
 .cover .note1{ left:128mm; top:177.4mm; font-size:15pt; transform:rotate(-3deg); transform-origin:left; color:#C98F9A; }
 .cover .note1-arrow{ left:118mm; top:181mm; width:12mm; height:6mm; overflow:visible; }
 
@@ -34,7 +34,7 @@
 .cover .index .t{ font-family:var(--f-sans); font-size:7.6pt; font-weight:400; letter-spacing:.005em; }
 .cover .index .p{ font-family:var(--f-mono); font-size:6pt; text-align:right; color:rgba(23,18,22,.6); }
 .cover .idx-label{ left:196mm; top:55.2mm; color:rgba(23,18,22,.55); }
-.cover .ver{ left:241.5mm; top:175mm; width:41.5mm; color:var(--tinta); }
+.cover .ver{ left:241.5mm; top:176mm; width:41.5mm; color:var(--tinta); }
 .cover .ver b{ font-weight:500; }
 .cover .ver .sq{ display:inline-block; width:2mm; height:2mm; background:var(--vinho); margin-right:1.4mm; vertical-align:-.15mm; }
 .cover .prov{ left:196mm; top:196mm; width:87mm; font-family:var(--f-sans); font-size:5.2pt; line-height:1.35; color:rgba(23,18,22,.55); text-align:right; transform:translateY(-100%); }
@@ -98,7 +98,7 @@
 .mf1 .h em{ font-style:italic; font-weight:280; color:var(--rosa); }
 .mf1 .gold{ left:196mm; top:126mm; width:22mm; height:.3mm; background:var(--dourado); }
 .mf1 .lead{ left:196mm; top:132mm; width:87mm; font-family:var(--f-serif); font-size:15pt; line-height:1.24; letter-spacing:-.004em; }
-.mf1 .p{ left:196mm; top:160mm; width:87mm; font-family:var(--f-serif); font-size:10pt; line-height:1.5; color:rgba(245,240,232,.88); }
+.mf1 .p{ left:196mm; top:158mm; width:87mm; font-family:var(--f-serif); font-size:11.5pt; line-height:1.5; color:rgba(245,240,232,.88); }
 .mf1 .foot{ left:14mm; top:197.6mm; width:269mm; display:flex; justify-content:space-between; color:rgba(245,240,232,.5); }
 
 .mf2{ background:var(--creme); color:var(--tinta); }
@@ -107,7 +107,7 @@
 .mf2 .pq{ left:14mm; top:30mm; width:62mm; font-family:var(--f-serif); font-style:italic; font-weight:340; font-size:24pt; line-height:1.06; letter-spacing:-.01em; color:var(--vinho); }
 .mf2 .pq-k{ left:14mm; top:58mm; width:60mm; color:rgba(23,18,22,.55); }
 .mf2 .gold{ left:14mm; top:26mm; width:14mm; height:.3mm; background:var(--dourado); }
-.mf2 .cols{ left:82.25mm; top:30mm; width:200.75mm; column-count:3; column-gap:4mm; column-fill:balance; font-family:var(--f-serif); font-size:9.6pt; line-height:1.5; }
+.mf2 .cols{ left:82.25mm; top:30mm; width:200.75mm; column-count:3; column-gap:5mm; column-fill:balance; font-family:var(--f-serif); font-size:10.8pt; line-height:1.45; }
 .mf2 .cols p{ margin:0 0 3.2mm; break-inside:avoid; }
 .mf2 .cols p.br{ font-size:12.5pt; line-height:1.28; margin:4.5mm 0 4.5mm; }
 .mf2 .cols p.end{ font-weight:600; margin-top:4.5mm; }
@@ -119,7 +119,7 @@
 .mf3 .hdr{ color:rgba(245,240,232,.6); }
 .mf3 .rule{ background:rgba(245,240,232,.22); }
 .mf3 .lead{ left:14mm; top:30mm; width:110mm; font-family:var(--f-serif); font-size:13.5pt; line-height:1.32; }
-.mf3 .sem{ left:14mm; top:62mm; width:110mm; font-family:var(--f-serif); font-style:italic; font-weight:340; font-size:11pt; line-height:1.6; color:rgba(245,240,232,.82); }
+.mf3 .sem{ left:14mm; top:62mm; width:110mm; font-family:var(--f-serif); font-style:italic; font-weight:400; font-size:13pt; line-height:1.6; color:rgba(245,240,232,.82); }
 .mf3 .four{ left:127.75mm; top:30mm; width:156mm; white-space:nowrap; font-family:var(--f-serif); font-weight:300; font-size:25pt; line-height:1.14; letter-spacing:-.014em; font-variation-settings:"opsz" 72; }
 .mf3 .four span{ display:block; }
 .mf3 .four .k{ font-family:var(--f-mono); font-size:5.6pt; letter-spacing:.1em; color:var(--dourado); display:inline-block; width:12mm; vertical-align:.9em; font-weight:400; }

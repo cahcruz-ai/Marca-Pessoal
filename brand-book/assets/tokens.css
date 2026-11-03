@@ -5,22 +5,22 @@
 @import url('fonts/fonts.css');
 
 :root{
-  /* Paleta núcleo v0.3 — "Governo Vivo" com o Azul Governo #0F1F3B (azul escolhido pela Cah: opção D) */
+  /* Paleta V0.6 — azul #0F1F3B APROVADO; demais cores: apoio em validação */
   --vinho:#651B32;         /* Vinho Assinatura  — assinatura, ênfase editorial */
   --azul:#0F1F3B;          /* Azul Governo      — sistema, estrutura, institucional */
   --creme:#F5F0E8;         /* Creme Campo       — base de leitura, materialidade */
   --rosa:#C98F9A;          /* Rosa Antigo       — humanidade, intervenção (sobre azul/escuros) */
   --tinta:#171216;         /* Tinta             — legibilidade, texto */
-  --dourado:#B0894F;       /* Dourado Detalhe   — fios, selos, marcos, hot stamping (≤ 2% da área) */
+  --dourado:#B0894F;       /* Dourado — PROPOSTO, opcional, não homologado; só detalhe */
   /* Tons derivados (funcionais) */
   --rosa-profundo:#A35F6C; /* intervenção manual sobre creme (contraste 4,2:1) */
   --creme-sombra:#E4DCCF;  /* fios, divisórias, campos secundários */
 
   /* Tipografia */
-  --f-serif:'Newsreader', Georgia, serif;          /* A · Editorial */
-  --f-sans:'IBM Plex Sans', Arial, sans-serif;     /* B · Técnica  */
-  --f-mono:'IBM Plex Mono', 'Courier New', monospace; /* B' · Indicadores */
-  --f-hand:'Caveat', cursive;                      /* C · Intervenção (provisória) */
+  --f-serif:'EB Garamond', Georgia, serif;         /* A · Editorial serifada (proposta) */
+  --f-sans:'Lato', Arial, sans-serif;              /* B · Técnica sem serifa (proposta) */
+  --f-mono:'Lato', Arial, sans-serif;              /* H6 · marcadores e metadados (Lato Bold) */
+  --f-hand:'Caveat', cursive;                      /* C · Intervenção manual — candidata em teste, não homologada */
 
   /* Grid mestre — 12 colunas */
   --m-x:14mm; --m-top:14mm; --m-bot:16mm;
@@ -45,7 +45,7 @@ body{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 .abs{ position:absolute; }
 
 /* Indicadores técnicos */
-.mono{ font-family:var(--f-mono); font-size:5.6pt; letter-spacing:.08em; text-transform:uppercase; line-height:1.45; }
+.mono{ font-family:var(--f-mono); font-weight:700; font-size:6.6pt; letter-spacing:.12em; text-transform:uppercase; line-height:1.45; }
 .caps{ font-family:var(--f-sans); font-weight:500; font-size:6.4pt; letter-spacing:.16em; text-transform:uppercase; }
 .hand{ font-family:var(--f-hand); font-weight:500; color:var(--rosa-profundo); line-height:1; }
 
