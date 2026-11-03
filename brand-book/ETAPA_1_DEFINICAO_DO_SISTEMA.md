@@ -4,7 +4,9 @@
 
 > **v0.4:** dourado aprovado como cor de detalhe. **Direção fotográfica aprovada pela Cah**, tendo como referência de clima a imagem enviada por ela (`assets/ref/referencia-clima-01.webp`).
 
-**Versão 0.4 · Protótipo de direção · Novembro 2026 · Status: EM VALIDAÇÃO**
+> **v0.5:** **Manifesto** de autoria da Cah diagramado em 3 páginas (abertura em azul, corpo em creme, assinatura em vinho), com o texto integral, sem edição. A tese da capa foi alinhada ao fechamento do manifesto: "A experiência fundamenta. O conhecimento esclarece. O método estrutura. E a ação materializa."
+
+**Versão 0.5 · Protótipo de direção · Novembro 2026 · Status: EM VALIDAÇÃO**
 
 > **v0.2:** a paleta foi substituída pela direção **Governo Vivo**, com o azul do ebook de referência, a pedido da Cah. A paleta v0.1 (petróleo/bordô) foi descartada.
 

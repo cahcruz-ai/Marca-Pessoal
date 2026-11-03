@@ -20,7 +20,7 @@
 .cover .layer-b{ position:absolute; inset:0; color:var(--azul); clip-path:inset(0 0 0 194mm); }
 
 .cover .on-dark{ color:rgba(245,240,232,.78); }
-.cover .thesis{ left:14mm; top:22mm; width:86mm; font-family:var(--f-serif); font-style:italic; font-weight:350; font-size:10.5pt; line-height:1.32; color:rgba(245,240,232,.82); }
+.cover .thesis{ left:14mm; top:22mm; width:86mm; font-family:var(--f-serif); font-style:italic; font-weight:350; font-size:9.6pt; line-height:1.3; color:rgba(245,240,232,.82); }
 .cover .terr-label{ left:14mm; top:181.6mm; }
 .cover .terr{ left:59.5mm; top:176mm; font-family:var(--f-serif); font-style:italic; font-weight:350; font-size:25pt; line-height:1; color:var(--creme); letter-spacing:-.005em; }
 .cover .uline{ left:58mm; top:186.4mm; width:62mm; height:6mm; overflow:visible; }
@@ -87,6 +87,52 @@
 .photo .note-a{ left:131mm; top:40mm; font-size:15pt; transform:rotate(-5deg); color:#C98F9A; }
 .photo .note-b{ left:263mm; top:38mm; font-size:13pt; transform:rotate(-4deg); color:#C98F9A; }
 
+
+/* ---------- MANIFESTO (3 páginas) ---------- */
+.mf .hdr{ left:14mm; top:12mm; width:269mm; display:flex; justify-content:space-between; }
+.mf .rule{ left:14mm; top:18.6mm; width:269mm; height:.25mm; }
+.mark{ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none'%3E%3Cpath d='M1,3.4 C20,2.2 42,4 62,2.8 C76,2 88,3.2 99,2' fill='none' stroke='%23C98F9A' stroke-width='1.3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") left bottom/100% .32em no-repeat; padding-bottom:.08em; }
+.mark-d{ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 6' preserveAspectRatio='none'%3E%3Cpath d='M1,3.4 C20,2.2 42,4 62,2.8 C76,2 88,3.2 99,2' fill='none' stroke='%23A35F6C' stroke-width='1.3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); }
+
+.mf1{ background:var(--azul); color:var(--creme); }
+.mf1 .grain{ left:0; top:0; width:297mm; height:210mm; opacity:.5; mix-blend-mode:soft-light; }
+.mf1 .hdr{ color:rgba(245,240,232,.62); }
+.mf1 .rule{ background:rgba(245,240,232,.22); }
+.mf1 .no{ left:14mm; top:26mm; color:var(--dourado); }
+.mf1 .h{ left:12.4mm; top:44mm; width:180mm; font-family:var(--f-serif); font-weight:300; font-size:66pt; line-height:.98; letter-spacing:-.022em; font-variation-settings:"opsz" 72; }
+.mf1 .h em{ font-style:italic; font-weight:280; color:var(--rosa); }
+.mf1 .gold{ left:196mm; top:126mm; width:22mm; height:.3mm; background:var(--dourado); }
+.mf1 .lead{ left:196mm; top:132mm; width:87mm; font-family:var(--f-serif); font-size:15pt; line-height:1.24; letter-spacing:-.004em; }
+.mf1 .p{ left:196mm; top:160mm; width:87mm; font-family:var(--f-serif); font-size:10pt; line-height:1.5; color:rgba(245,240,232,.88); }
+.mf1 .foot{ left:14mm; top:197.6mm; width:269mm; display:flex; justify-content:space-between; color:rgba(245,240,232,.5); }
+
+.mf2{ background:var(--creme); color:var(--tinta); }
+.mf2 .hdr{ color:rgba(23,18,22,.62); }
+.mf2 .rule{ background:rgba(23,18,22,.25); }
+.mf2 .pq{ left:14mm; top:30mm; width:62mm; font-family:var(--f-serif); font-style:italic; font-weight:340; font-size:24pt; line-height:1.06; letter-spacing:-.01em; color:var(--vinho); }
+.mf2 .pq-k{ left:14mm; top:58mm; width:60mm; color:rgba(23,18,22,.55); }
+.mf2 .gold{ left:14mm; top:26mm; width:14mm; height:.3mm; background:var(--dourado); }
+.mf2 .cols{ left:82.25mm; top:30mm; width:200.75mm; column-count:3; column-gap:4mm; column-fill:balance; font-family:var(--f-serif); font-size:9.6pt; line-height:1.5; }
+.mf2 .cols p{ margin:0 0 3.2mm; break-inside:avoid; }
+.mf2 .cols p.br{ font-size:12.5pt; line-height:1.28; margin:4.5mm 0 4.5mm; }
+.mf2 .cols p.end{ font-weight:600; margin-top:4.5mm; }
+.mf2 .note{ left:14mm; top:165mm; font-size:14pt; transform:rotate(-3deg); }
+.mf2 .foot{ left:14mm; top:197.6mm; width:269mm; display:flex; justify-content:space-between; color:rgba(23,18,22,.55); }
+
+.mf3{ background:var(--vinho); color:var(--creme); }
+.mf3 .grain{ left:0; top:0; width:297mm; height:210mm; opacity:.45; mix-blend-mode:soft-light; }
+.mf3 .hdr{ color:rgba(245,240,232,.6); }
+.mf3 .rule{ background:rgba(245,240,232,.22); }
+.mf3 .lead{ left:14mm; top:30mm; width:110mm; font-family:var(--f-serif); font-size:13.5pt; line-height:1.32; }
+.mf3 .sem{ left:14mm; top:62mm; width:110mm; font-family:var(--f-serif); font-style:italic; font-weight:340; font-size:11pt; line-height:1.6; color:rgba(245,240,232,.82); }
+.mf3 .four{ left:127.75mm; top:30mm; width:156mm; white-space:nowrap; font-family:var(--f-serif); font-weight:300; font-size:25pt; line-height:1.14; letter-spacing:-.014em; font-variation-settings:"opsz" 72; }
+.mf3 .four span{ display:block; }
+.mf3 .four .k{ font-family:var(--f-mono); font-size:5.6pt; letter-spacing:.1em; color:var(--dourado); display:inline-block; width:12mm; vertical-align:.9em; font-weight:400; }
+.mf3 .gold{ left:127.75mm; top:132mm; width:155.25mm; height:.25mm; background:var(--dourado); opacity:.9; }
+.mf3 .sig{ left:127.75mm; top:140mm; font-family:var(--f-serif); font-weight:500; font-size:30pt; line-height:1; letter-spacing:-.015em; }
+.mf3 .sig2{ left:127.75mm; top:154mm; font-family:var(--f-serif); font-style:italic; font-weight:340; font-size:15pt; color:var(--rosa); }
+.mf3 .foot{ left:14mm; top:197.6mm; width:269mm; display:flex; justify-content:space-between; color:rgba(245,240,232,.5); }
+
 /* ---------- PÁGINA · PALETA v0.2 ---------- */
 .pal{ background:var(--creme); }
 .pal .hdr-l{ left:14mm; top:12mm; color:rgba(23,18,22,.62); }
@@ -119,6 +165,11 @@
 .pal .prop{ left:241.5mm; top:180mm; width:41.5mm; }
 .pal .prop .bar{ display:flex; height:3.6mm; margin-top:1mm; outline:.2mm solid rgba(23,18,22,.2); }
 .pal .foot{ left:14mm; top:197.6mm; width:269mm; display:flex; justify-content:space-between; color:rgba(23,18,22,.55); }
+.grain-tile{ left:0; top:0; background:url("assets/grain.png") 0 0/14mm 14mm repeat; }
+.photo .fr .baked{ display:block; width:100%; height:100%; }
+.photo .fr .live{ display:none; width:100%; height:100%; }
+.baking .photo .fr .baked{ display:none; }
+.baking .photo .fr .live{ display:block; }
 </style>
 </head>
 <body>
@@ -131,6 +182,7 @@
       <feColorMatrix type="saturate" values="0"/>
       <feComponentTransfer><feFuncA type="table" tableValues="0 .55"/></feComponentTransfer>
     </filter>
+    <pattern id="gt" width="14" height="14" patternUnits="userSpaceOnUse"><image href="assets/grain.png" width="14" height="14"/></pattern>
     <filter id="fineGrain" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="2.4" numOctaves="2" seed="3" stitchTiles="stitch"/>
       <feColorMatrix type="saturate" values="0"/>
@@ -154,7 +206,7 @@
      ===================================================== -->
 <section class="page cover">
   <div class="abs field"></div>
-  <svg class="abs grain" viewBox="0 0 194 210" preserveAspectRatio="none"><rect width="194" height="210" filter="url(#grain)"/></svg>
+  <div class="abs grain grain-tile" style="width:194mm;height:210mm"></div>
 
   <!-- grid de 12 colunas como linguagem (hairlines) -->
   <svg class="abs cols" viewBox="0 0 269 210" preserveAspectRatio="none">
@@ -195,7 +247,7 @@
   <div class="abs mono lbl-c5">Nº 00 — Capa<br><span class="coord">x 014 · y 014 · grid 12 col</span></div>
   <div class="abs mono lbl-r">Documento canônico<br>de marca</div>
 
-  <p class="abs thesis" style="top:25mm">A experiência fundamenta.<br>O método estrutura.<br>A identidade materializa.</p>
+  <p class="abs thesis" style="top:23.4mm">A experiência fundamenta.<br>O conhecimento esclarece.<br>O método estrutura.<br>E a ação materializa.</p>
 
   <!-- Nome: atravessa do campo estrutural (azul) para o papel (creme) -->
   <div class="abs name">
@@ -211,7 +263,7 @@
   <div class="abs hand note1">hipótese editorial — validar</div>
 
   <!-- painel direito: papel -->
-  <div class="abs tab"><span class="mono">v0.4</span></div>
+  <div class="abs tab"><span class="mono">v0.5</span></div>
   <div class="abs bb">Brand Book</div>
   <div class="abs caps bb-sub">Visual Identity System<br><span style="color:rgba(23,18,22,.55)">Manual canônico de marca</span></div>
 
@@ -224,10 +276,76 @@
     <div class="row"><span class="n">V</span><span class="t">Arquitetura e governança</span><span class="p">34</span></div>
   </div>
 
-  <div class="abs mono ver"><span class="sq"></span><b>Versão 0.4</b><br>Protótipo de direção<br>Novembro 2026<br>Status: em validação</div>
-  <div class="abs prov">Assinatura tipográfica provisória — não constitui logotipo aprovado. Paleta v0.4. Paginação indicativa.</div>
+  <div class="abs mono ver"><span class="sq"></span><b>Versão 0.5</b><br>Protótipo de direção<br>Novembro 2026<br>Status: em validação</div>
+  <div class="abs prov">Assinatura tipográfica provisória — não constitui logotipo aprovado. Paleta v0.5. Paginação indicativa.</div>
 </section>
 
+
+
+<!-- =====================================================
+     MANIFESTO 1/3 — ABERTURA (texto: Cah Cruz)
+     ===================================================== -->
+<section class="page mf mf1">
+  <div class="abs grain grain-tile" style="width:297mm;height:210mm"></div>
+  <div class="abs mono hdr"><span>Parte I — Fundação da identidade</span><span>06 · Manifesto &nbsp;&nbsp;&nbsp; p. 05</span></div>
+  <div class="abs rule"></div>
+  <div class="abs mono no">Manifesto · 1 / 3</div>
+  <h1 class="abs h">O domínio não se declara. <em>Se constrói.</em></h1>
+  <div class="abs gold"></div>
+  <p class="abs lead">Existe uma diferença entre conhecer um caminho e ter aprendido a percorrê-lo.</p>
+  <p class="abs p">O conhecimento amplia possibilidades. A experiência revela limites. Mas é a capacidade de transformar ambos em <span class="mark">critério, método e decisão</span> que constrói o verdadeiro domínio.</p>
+  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.5</span><span>Texto: Cah Cruz</span></div>
+</section>
+
+<!-- =====================================================
+     MANIFESTO 2/3 — CORPO
+     ===================================================== -->
+<section class="page mf mf2">
+  <div class="abs mono hdr"><span>Parte I — Fundação da identidade</span><span>06 · Manifesto &nbsp;&nbsp;&nbsp; p. 06</span></div>
+  <div class="abs rule"></div>
+  <div class="abs gold"></div>
+  <p class="abs pq">Autonomia não é ausência de apoio.</p>
+  <div class="abs mono pq-k">Manifesto · 2 / 3</div>
+  <div class="abs hand note">antes de propor,<br>compreender</div>
+  <div class="abs cols">
+    <p>Eu não acredito na força como espetáculo. Nem na superação como argumento suficiente de autoridade.</p>
+    <p>Acredito no trabalho que permanece quando o entusiasmo termina. Na clareza que nasce de perguntas difíceis. Na responsabilidade de olhar para a realidade como ela é, antes de decidir o que fazer com ela.</p>
+    <p class="br">Aprendi que reconstruir não significa simplesmente começar de novo.</p>
+    <p>Significa compreender o que não se sustentou, reconhecer o que precisa ser preservado e estabelecer estruturas capazes de suportar aquilo que se deseja construir.</p>
+    <p>Não se trata de controlar todas as circunstâncias. Trata-se de desenvolver condições para decidir melhor diante delas.</p>
+    <p>Por isso, meu trabalho não começa com promessas. Começa com <span class="mark mark-d">investigação.</span></p>
+    <p>Antes de propor caminhos, é preciso compreender estruturas. Antes de acelerar, identificar gargalos. Antes de construir, estabelecer fundamentos.</p>
+    <p>O método existe para que o conhecimento deixe de ser apenas compreendido e passe a orientar ações concretas.</p>
+    <p>A técnica oferece precisão. A experiência oferece perspectiva. O pensamento crítico estabelece critérios. A execução transforma decisões em realidade.</p>
+    <p class="br">Nenhum desses elementos, isoladamente, é suficiente.</p>
+    <p>Não me interessa produzir dependência de respostas prontas. Interessa-me desenvolver a capacidade de compreender, decidir, agir e sustentar resultados com crescente autonomia.</p>
+    <p>Porque autonomia não é ausência de apoio.</p>
+    <p>É possuir recursos, consciência e estrutura para exercer a própria responsabilidade.</p>
+    <p class="end">É nisso que acredito. É a partir disso que construo.</p>
+  </div>
+  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.5</span><span>Texto: Cah Cruz</span></div>
+</section>
+
+<!-- =====================================================
+     MANIFESTO 3/3 — ASSINATURA
+     ===================================================== -->
+<section class="page mf mf3">
+  <div class="abs grain grain-tile" style="width:297mm;height:210mm"></div>
+  <div class="abs mono hdr"><span>Parte I — Fundação da identidade</span><span>06 · Manifesto &nbsp;&nbsp;&nbsp; p. 07</span></div>
+  <div class="abs rule"></div>
+  <p class="abs lead">A Cah Cruz nasce desse encontro entre aquilo que foi vivido, aquilo que foi estudado e aquilo que pode ser transformado em método.</p>
+  <p class="abs sem">Sem romantizar dificuldades.<br>Sem confundir intensidade com progresso.<br>Sem substituir consistência por aparência.</p>
+  <div class="abs four">
+    <span><i class="k">01</i>Aqui, a experiência fundamenta.</span>
+    <span><i class="k">02</i>O conhecimento esclarece.</span>
+    <span><i class="k">03</i>O método estrutura.</span>
+    <span><i class="k">04</i>E a ação materializa.</span>
+  </div>
+  <div class="abs gold"></div>
+  <div class="abs sig">Cah Cruz.</div>
+  <div class="abs sig2">Domínio Vivido.</div>
+  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.5</span><span>Manifesto · 3 / 3 · Texto: Cah Cruz</span></div>
+</section>
 
 <!-- =====================================================
      PÁGINA · PALETA v0.2 — GOVERNO VIVO + AZUL DO EBOOK
@@ -306,7 +424,7 @@
     <div class="bar"><i style="flex:48;background:var(--creme)"></i><i style="flex:25;background:var(--azul)"></i><i style="flex:12;background:var(--tinta)"></i><i style="flex:8;background:var(--vinho)"></i><i style="flex:5;background:var(--rosa)"></i><i style="flex:2;background:var(--dourado)"></i></div>
   </div>
 
-  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.4 protótipo · paleta em validação</span><span>* CMYK estimado — converter com perfil ICC FOGRA39 e aprovar em prova física.</span></div>
+  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.5 protótipo · paleta em validação</span><span>* CMYK estimado — converter com perfil ICC FOGRA39 e aprovar em prova física.</span></div>
 </section>
 
 <!-- =====================================================
@@ -340,7 +458,8 @@
 
   <!-- ===== FRAME A — Retrato de trabalho (ESPAÇO RESERVADO) ===== -->
   <div class="fr frA">
-    <svg viewBox="0 0 87.25 152" preserveAspectRatio="xMidYMid slice">
+    <img class="baked" src="assets/frames/frA.jpg" alt="">
+    <div class="live"><svg viewBox="0 0 87.25 152" preserveAspectRatio="xMidYMid slice">
       <defs>
         <radialGradient id="aWin" cx="-.15" cy=".28" r="1.05"><stop offset="0" stop-color="#CDBEA6" stop-opacity=".62"/><stop offset=".45" stop-color="#5B5F59" stop-opacity=".35"/><stop offset="1" stop-color="#0F1828" stop-opacity="0"/></radialGradient>
         <linearGradient id="aDesk" x1="0" x2="1"><stop offset="0" stop-color="#5A4D40"/><stop offset=".55" stop-color="#2E2924"/><stop offset="1" stop-color="#1A1816"/></linearGradient>
@@ -382,22 +501,23 @@
       <rect x="4" y="4" width="57" height="9.2" fill="#F5F0E8"/>
       <text x="6" y="7.9" font-family="IBM Plex Mono" font-weight="500" font-size="2.15" letter-spacing=".14" fill="#651B32">ESPAÇO RESERVADO</text>
       <text x="6" y="11" font-family="IBM Plex Mono" font-size="2.05" letter-spacing=".12" fill="#171216">FOTOGRAFIA REAL DE CAH CRUZ — A PRODUZIR</text>
-      <rect width="87.25" height="152" filter="url(#fineGrain)" opacity=".9"/>
-    </svg>
+      <rect width="87.25" height="152" fill="url(#gt)" opacity=".9"/>
+    </svg></div>
   </div>
   <div class="cap capA"><b>A · RETRATO DE TRABALHO</b>Plano médio · 50 mm · f/2.8. Figura no terço direito, olhar no material. A mesa ocupa o terço inferior.</div>
   <div class="abs hand note-a">olhar no trabalho,<br>não na câmera</div>
 
   <!-- ===== FRAME B — Mãos e escrita (ESTUDO) ===== -->
   <div class="fr frB">
-    <img src="assets/ref/referencia-clima-01.webp" alt="Referência de clima: mãos escrevendo em caderno sobre mesa azul, luz lateral" style="width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block">
+    <img src="assets/ref/referencia-clima-01.jpg" alt="Referência de clima: mãos escrevendo em caderno sobre mesa azul, luz lateral" style="width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block">
     <div style="position:absolute;left:4mm;top:4mm;background:var(--creme);padding:1.1mm 2mm;font-family:var(--f-mono);font-size:5.4pt;letter-spacing:.1em;line-height:1.45;color:var(--tinta)"><b style="color:var(--vinho);font-weight:500">REFERÊNCIA DE CLIMA · APROVADA</b><br>ENVIADA POR CAH · NÃO É FOTOGRAFIA DE CAH</div>
   </div>
   <div class="cap capB"><b>B · MÃOS E ESCRITA — REFERÊNCIA APROVADA</b>Superfície azul, luz lateral com sombra de folhagem, vinho e rosa em materiais reais, dourado só em objetos de uso (clipe, anel, caneta).</div>
 
   <!-- ===== FRAME C — Objeto (ESTUDO) ===== -->
   <div class="fr frC">
-    <svg viewBox="0 0 41.5 62" preserveAspectRatio="xMidYMid slice">
+    <img class="baked" src="assets/frames/frC.jpg" alt="">
+    <div class="live"><svg viewBox="0 0 41.5 62" preserveAspectRatio="xMidYMid slice">
       <defs>
         <linearGradient id="cStone" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#CFC7BA"/><stop offset="1" stop-color="#6E6961"/></linearGradient>
         <linearGradient id="cBook" x1="0" x2="1"><stop offset="0" stop-color="#7A2440"/><stop offset="1" stop-color="#3C0F1D"/></linearGradient>
@@ -420,14 +540,15 @@
       </g>
       <rect x="2.6" y="2.6" width="24.6" height="4.6" fill="#F5F0E8"/>
       <text x="3.8" y="5.6" font-family="IBM Plex Mono" font-weight="500" font-size="1.85" letter-spacing=".1" fill="#171216">ESTUDO · NÃO É FOTO</text>
-      <rect width="41.5" height="62" filter="url(#fineGrain)" opacity=".8"/>
-    </svg>
+      <rect width="41.5" height="62" fill="url(#gt)" opacity=".8"/>
+    </svg></div>
   </div>
   <div class="cap capC"><b>C · OBJETO EM USO</b>85 mm. Material de trabalho sobre superfície mineral.</div>
 
   <!-- ===== FRAME D — Ambiente habitado (ESTUDO) ===== -->
   <div class="fr frD">
-    <svg viewBox="0 0 64.25 62" preserveAspectRatio="xMidYMid slice">
+    <img class="baked" src="assets/frames/frD.jpg" alt="">
+    <div class="live"><svg viewBox="0 0 64.25 62" preserveAspectRatio="xMidYMid slice">
       <defs>
         <linearGradient id="dWall" x1="0" x2="1"><stop offset="0" stop-color="#A69C8C"/><stop offset=".6" stop-color="#4A4C48"/><stop offset="1" stop-color="#262B2C"/></linearGradient>
         <linearGradient id="dDesk" x1="0" x2="1"><stop offset="0" stop-color="#6A5A48"/><stop offset="1" stop-color="#231F1B"/></linearGradient>
@@ -454,14 +575,15 @@
       <text x="31.4" y="11.7" font-family="IBM Plex Mono" font-size="1.75" letter-spacing=".1" fill="#F5F0E8" opacity=".55">RESERVADO AO TÍTULO</text>
       <rect x="2.6" y="54.6" width="24.6" height="4.6" fill="#F5F0E8"/>
       <text x="3.8" y="57.6" font-family="IBM Plex Mono" font-weight="500" font-size="1.85" letter-spacing=".1" fill="#171216">ESTUDO · NÃO É FOTO</text>
-      <rect width="64.25" height="62" filter="url(#fineGrain)" opacity=".85"/>
-    </svg>
+      <rect width="64.25" height="62" fill="url(#gt)" opacity=".85"/>
+    </svg></div>
   </div>
   <div class="cap capD"><b>D · AMBIENTE HABITADO</b>35 mm. Mesa organizada, não encenada. Espaço negativo planejado para título.</div>
 
-  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.4 protótipo</span><span>Quadros A, C e D: estudos de composição e espaço reservado. Quadro B: referência de clima — nenhuma imagem é fotografia de Cah.</span></div>
+  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.5 protótipo</span><span>Quadros A, C e D: estudos de composição e espaço reservado. Quadro B: referência de clima — nenhuma imagem é fotografia de Cah.</span></div>
 </section>
 
-<script>if(location.search.includes('grid'))document.documentElement.classList.add('gridview');</script>
+<script>if(location.search.includes('bake'))document.documentElement.classList.add('baking');
+if(location.search.includes('grid'))document.documentElement.classList.add('gridview');</script>
 </body>
 </html>
