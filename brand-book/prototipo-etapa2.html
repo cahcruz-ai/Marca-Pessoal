@@ -97,7 +97,7 @@
 .pal .title em{ font-style:italic; font-weight:340; }
 .pal .lead{ left:14mm; top:72mm; width:62mm; font-family:var(--f-serif); font-size:10.2pt; line-height:1.3; }
 .pal .body{ left:14mm; top:91mm; width:64.25mm; font-size:6.9pt; line-height:1.55; color:rgba(23,18,22,.86); }
-.pal .origin{ left:14mm; top:140mm; width:64.25mm; border-top:.2mm solid rgba(23,18,22,.25); padding-top:2mm; font-size:6pt; line-height:1.5; color:rgba(23,18,22,.78); }
+.pal .origin{ left:14mm; top:134mm; width:64.25mm; border-top:.2mm solid rgba(23,18,22,.25); padding-top:2mm; font-size:6pt; line-height:1.5; color:rgba(23,18,22,.78); }
 .pal .origin .sw{ display:inline-block; width:3.2mm; height:3.2mm; vertical-align:-.7mm; margin-right:1mm; }
 .pal .k{ font-family:var(--f-mono); font-size:5.3pt; letter-spacing:.08em; text-transform:uppercase; color:var(--azul); display:block; margin-bottom:1mm; }
 .pal .f{ position:absolute; top:24mm; height:106mm; padding:3.2mm; display:flex; flex-direction:column; justify-content:flex-end; }
@@ -107,16 +107,16 @@
 .pal .f .codes{ font-family:var(--f-mono); font-size:5.2pt; line-height:1.55; letter-spacing:.04em; }
 .pal .f .pct{ position:absolute; top:3.2mm; left:3.2mm; font-family:var(--f-mono); font-size:5.2pt; letter-spacing:.08em; }
 .pal .note-az{ left:92mm; top:44mm; font-size:15pt; color:var(--rosa); transform:rotate(-4deg); }
-.pal .mx{ left:82.25mm; top:138mm; width:155.5mm; }
-.pal .mx .r{ display:grid; grid-template-columns:30mm 17mm 14mm 1fr; align-items:center; border-top:.2mm solid rgba(23,18,22,.2); padding:1.05mm 0; font-size:6.1pt; }
+.pal .mx{ left:82.25mm; top:134mm; width:155.5mm; }
+.pal .mx .r{ display:grid; grid-template-columns:30mm 17mm 14mm 1fr; align-items:center; border-top:.2mm solid rgba(23,18,22,.2); padding:.85mm 0; font-size:6.1pt; }
 .pal .mx .r:last-child{ border-bottom:.2mm solid rgba(23,18,22,.2); }
 .pal .mx .chip{ display:inline-block; width:14mm; height:4.4mm; font-family:var(--f-serif); font-size:7.5pt; line-height:4.4mm; text-align:center; }
 .pal .mx .ratio{ font-family:var(--f-mono); font-size:6pt; }
 .pal .mx .ok{ color:#2F5D3A; } .pal .mx .lim{ color:#8A5A12; } .pal .mx .no{ color:var(--vinho); }
-.pal .der{ left:241.5mm; top:138mm; width:41.5mm; }
+.pal .der{ left:241.5mm; top:134mm; width:41.5mm; }
 .pal .der .d{ display:grid; grid-template-columns:8mm 1fr; gap:2mm; align-items:center; padding:1.2mm 0; border-top:.2mm solid rgba(23,18,22,.2); font-size:5.6pt; line-height:1.35; }
 .pal .der .d i{ display:block; height:8mm; }
-.pal .prop{ left:241.5mm; top:174mm; width:41.5mm; }
+.pal .prop{ left:241.5mm; top:180mm; width:41.5mm; }
 .pal .prop .bar{ display:flex; height:3.6mm; margin-top:1mm; outline:.2mm solid rgba(23,18,22,.2); }
 .pal .foot{ left:14mm; top:197.6mm; width:269mm; display:flex; justify-content:space-between; color:rgba(23,18,22,.55); }
 </style>
@@ -171,7 +171,7 @@
         <line x1="159.25" y1="0" x2="159.25" y2="210"/><line x1="178" y1="0" x2="178" y2="210"/>
       </g>
       <!-- linhas de base de leitura -->
-      <g stroke="rgba(245,240,232,.14)"><line x1="-14" y1="172" x2="180" y2="172"/></g>
+      <g stroke="#B0894F" stroke-width=".22" opacity=".85"><line x1="0" y1="172" x2="180" y2="172"/></g>
       <g stroke="rgba(23,18,22,.16)"><line x1="182" y1="172" x2="283" y2="172"/></g>
     </g>
   </svg>
@@ -211,7 +211,7 @@
   <div class="abs hand note1">hipótese editorial — validar</div>
 
   <!-- painel direito: papel -->
-  <div class="abs tab"><span class="mono">v0.3</span></div>
+  <div class="abs tab"><span class="mono">v0.4</span></div>
   <div class="abs bb">Brand Book</div>
   <div class="abs caps bb-sub">Visual Identity System<br><span style="color:rgba(23,18,22,.55)">Manual canônico de marca</span></div>
 
@@ -224,8 +224,8 @@
     <div class="row"><span class="n">V</span><span class="t">Arquitetura e governança</span><span class="p">34</span></div>
   </div>
 
-  <div class="abs mono ver"><span class="sq"></span><b>Versão 0.3</b><br>Protótipo de direção<br>Novembro 2026<br>Status: em validação</div>
-  <div class="abs prov">Assinatura tipográfica provisória — não constitui logotipo aprovado. Paleta v0.3. Paginação indicativa.</div>
+  <div class="abs mono ver"><span class="sq"></span><b>Versão 0.4</b><br>Protótipo de direção<br>Novembro 2026<br>Status: em validação</div>
+  <div class="abs prov">Assinatura tipográfica provisória — não constitui logotipo aprovado. Paleta v0.4. Paginação indicativa.</div>
 </section>
 
 
@@ -252,7 +252,7 @@
   <!-- campos cromáticos: c4–c6 · c7–c8 · c9–c10 · c11 · c12 -->
   <div class="f" style="left:82.25mm; width:64.25mm; background:var(--azul); color:var(--creme);">
     <span class="pct" style="color:rgba(245,240,232,.7)">25% · sistema</span>
-    <div class="nm">Azul Governo</div>
+    <div style="width:22mm;height:.3mm;background:var(--dourado);margin-bottom:3mm"></div><div class="nm">Azul Governo</div>
     <div class="role">Sistema · estrutura · institucional</div>
     <div class="codes">HEX #0F1F3B<br>RGB 15 · 31 · 59<br>CMYK ≈ 100 · 85 · 40 · 50*</div>
   </div>
@@ -289,6 +289,7 @@
     <div class="r"><span><span class="chip" style="background:var(--vinho);color:var(--creme)">Aa</span></span><span class="ratio">10,54 : 1</span><span class="ratio ok">AAA</span><span>Creme sobre vinho — chamadas, botões de ação principal.</span></div>
     <div class="r"><span><span class="chip" style="background:var(--azul);color:var(--creme)">Aa</span></span><span class="ratio">14,47 : 1</span><span class="ratio ok">AAA</span><span>Creme sobre azul — campos institucionais, capas.</span></div>
     <div class="r"><span><span class="chip" style="background:var(--azul);color:var(--rosa)">Aa</span></span><span class="ratio">6,16 : 1</span><span class="ratio ok">AA</span><span>Rosa sobre azul — notas manuscritas, destaques e detalhes.</span></div>
+    <div class="r"><span><span class="chip" style="background:var(--azul);color:var(--dourado)">Aa</span></span><span class="ratio">5,11 : 1</span><span class="ratio ok">AA</span><span>Dourado sobre azul — fios, selos, números de marco. Nunca texto corrido.</span></div>
     <div class="r"><span><span class="chip" style="background:var(--creme);color:var(--rosa-profundo);outline:.2mm solid rgba(23,18,22,.2)">Aa</span></span><span class="ratio">4,20 : 1</span><span class="ratio lim">AA grande</span><span>Rosa profundo sobre creme — anotações sobre papel.</span></div>
     <div class="r"><span><span class="chip" style="background:var(--creme);color:var(--rosa);outline:.2mm solid rgba(23,18,22,.2)">Aa</span></span><span class="ratio">2,35 : 1</span><span class="ratio no">PROIBIDO</span><span>Rosa sobre creme — nunca para texto; só superfícies e fios.</span></div>
     <div class="r"><span><span class="chip" style="background:var(--azul);color:var(--vinho)">Aa</span></span><span class="ratio">1,37 : 1</span><span class="ratio no">PROIBIDO</span><span>Vinho sobre azul — só justaposição de campos, nunca texto.</span></div>
@@ -296,22 +297,23 @@
 
   <div class="abs der">
     <span class="k">Tons derivados</span>
+    <div class="d"><i style="background:var(--dourado)"></i><span><b>Dourado detalhe</b> #B0894F<br>fios, selos, hot stamping · ≤ 2%</span></div>
     <div class="d"><i style="background:var(--rosa-profundo)"></i><span><b>Rosa profundo</b> #A35F6C<br>intervenção sobre creme</span></div>
     <div class="d"><i style="background:var(--creme-sombra)"></i><span><b>Creme sombra</b> #E4DCCF<br>fios e divisórias</span></div>
   </div>
   <div class="abs prop">
     <span class="k">Proporção de área</span>
-    <div class="bar"><i style="flex:50;background:var(--creme)"></i><i style="flex:25;background:var(--azul)"></i><i style="flex:12;background:var(--tinta)"></i><i style="flex:8;background:var(--vinho)"></i><i style="flex:5;background:var(--rosa)"></i></div>
+    <div class="bar"><i style="flex:48;background:var(--creme)"></i><i style="flex:25;background:var(--azul)"></i><i style="flex:12;background:var(--tinta)"></i><i style="flex:8;background:var(--vinho)"></i><i style="flex:5;background:var(--rosa)"></i><i style="flex:2;background:var(--dourado)"></i></div>
   </div>
 
-  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.3 protótipo · paleta em validação</span><span>* CMYK estimado — converter com perfil ICC FOGRA39 e aprovar em prova física.</span></div>
+  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.4 protótipo · paleta em validação</span><span>* CMYK estimado — converter com perfil ICC FOGRA39 e aprovar em prova física.</span></div>
 </section>
 
 <!-- =====================================================
      PÁGINA B — DIREÇÃO FOTOGRÁFICA
      ===================================================== -->
 <section class="page photo">
-  <div class="abs mono hdr-l">Parte III — Direção de arte e fotografia</div>
+  <div class="abs mono hdr-l">Parte III — Direção de arte e fotografia &nbsp;·&nbsp; <span style="color:#2F5D3A">✓ direção aprovada por Cah · nov 2026</span></div>
   <div class="abs mono hdr-r">12 · Direção fotográfica &nbsp;&nbsp;&nbsp; p. 23</div>
   <div class="abs hdr-rule"></div>
 
@@ -322,7 +324,7 @@
   <p class="abs body">A câmera registra decisões em curso: a mão que reescreve, o documento revisado, a mesa em uso. A presença de Cah é de autoria, não de vitrine. Luz lateral, sombra com profundidade e textura visível fazem de cada imagem um registro de método — não um anúncio.</p>
 
   <div class="abs specs">
-    <div class="r"><span class="k">LUZ</span><span class="v">Natural, lateral, 45–90°. Uma fonte dominante; rebatimento mínimo.</span></div>
+    <div class="r"><span class="k">LUZ</span><span class="v">Natural, lateral, 45–90°. Uma fonte dominante. Sombra de folhagem permitida como textura.</span></div>
     <div class="r"><span class="k">TEMPERATURA</span><span class="v">4.800–5.200 K. Neutra com tendência morna controlada.</span></div>
     <div class="r"><span class="k">CONTRASTE</span><span class="v">Moderado. Pretos levemente elevados; altas luzes contidas.</span></div>
     <div class="r"><span class="k">ENQUADRAMENTO</span><span class="v">Planos fechados e médios. Assimetria; espaço negativo reservado ao texto.</span></div>
@@ -334,7 +336,7 @@
     <div class="bar"><i style="background:#172540"></i><i style="background:#363B4A"></i><i style="background:#6F6A62"></i><i style="background:#B4A894"></i><i style="background:#EAE1D3"></i></div>
     <div class="cap">Sombras puxadas para o azul, altas para o creme. Saturação −10 a −15. Grão fino, visível em 100%.</div>
   </div>
-  <div class="abs avoid"><b>EVITAR</b>&nbsp; banco de imagem · braços cruzados · luz frontal chapada · luxo cenográfico · filtros de época · sorriso para a câmera como regra.</div>
+  <div class="abs avoid"><b>EVITAR</b>&nbsp; banco de imagem · braços cruzados · luz frontal chapada · luxo cenográfico · filtros de época · dourado em grandes áreas ou como ostentação.</div>
 
   <!-- ===== FRAME A — Retrato de trabalho (ESPAÇO RESERVADO) ===== -->
   <div class="fr frA">
@@ -388,55 +390,10 @@
 
   <!-- ===== FRAME B — Mãos e escrita (ESTUDO) ===== -->
   <div class="fr frB">
-    <svg viewBox="0 0 109.75 79" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <linearGradient id="bSurf" x1="0" x2="1" y1="0" y2=".3"><stop offset="0" stop-color="#4B4136"/><stop offset=".5" stop-color="#2A2622"/><stop offset="1" stop-color="#151413"/></linearGradient>
-        <linearGradient id="bPaper" x1="0" x2="1"><stop offset="0" stop-color="#F6EFE3"/><stop offset=".7" stop-color="#D3C8B6"/><stop offset="1" stop-color="#9E9483"/></linearGradient>
-        <linearGradient id="bPaper2" x1="0" x2="1"><stop offset="0" stop-color="#E4DACA"/><stop offset="1" stop-color="#7F776B"/></linearGradient>
-      </defs>
-      <rect width="109.75" height="79" fill="url(#bSurf)"/>
-      <rect width="109.75" height="79" filter="url(#mineral)" opacity=".6"/>
-      <!-- folha de baixo -->
-      <g transform="rotate(7 60 42)">
-        <rect x="38" y="10" width="44" height="60" fill="#000" opacity=".5" filter="url(#softShadow)" transform="translate(2.2 1.6)"/>
-        <rect x="38" y="10" width="44" height="60" fill="url(#bPaper2)"/>
-      </g>
-      <!-- folha principal -->
-      <g transform="rotate(-6 48 40)">
-        <rect x="26" y="8" width="46" height="63" fill="#000" opacity=".55" filter="url(#softShadow)" transform="translate(2.6 1.8)"/>
-        <rect x="26" y="8" width="46" height="63" fill="url(#bPaper)"/>
-        <text x="30" y="15" font-family="IBM Plex Mono" font-size="1.7" letter-spacing=".1" fill="#0F1F3B" opacity=".8">DIAGNÓSTICO · FASE 01</text>
-        <g stroke="#2E3133" stroke-width=".42" opacity=".55" stroke-linecap="round">
-          <line x1="30" y1="20" x2="64" y2="20"/><line x1="30" y1="23.4" x2="60" y2="23.4"/><line x1="30" y1="26.8" x2="66" y2="26.8"/>
-          <line x1="30" y1="33" x2="57" y2="33"/><line x1="30" y1="36.4" x2="63" y2="36.4"/><line x1="30" y1="39.8" x2="49" y2="39.8"/>
-          <line x1="30" y1="46" x2="65" y2="46"/><line x1="30" y1="49.4" x2="61" y2="49.4"/><line x1="30" y1="52.8" x2="55" y2="52.8"/>
-        </g>
-        <!-- intervenção: riscado + sublinhado + círculo -->
-        <path d="M29.5,36.6 C40,36 52,36.9 63.5,36.2" stroke="#A35F6C" stroke-width=".55" fill="none" stroke-linecap="round"/>
-        <path d="M30,50.6 C38,50.1 48,51 61.5,50.2" stroke="#A35F6C" stroke-width=".5" fill="none" stroke-linecap="round"/>
-        <ellipse cx="62" cy="27" rx="6.4" ry="2.6" stroke="#A35F6C" stroke-width=".42" fill="none" transform="rotate(-4 62 27)"/>
-        <path d="M67,24 C70,20 72,18 75,17" stroke="#A35F6C" stroke-width=".38" fill="none" stroke-linecap="round"/>
-      </g>
-      <!-- caneta -->
-      <g transform="rotate(-32 80 52)">
-        <rect x="58" y="52" width="40" height="2.6" rx="1.3" fill="#000" opacity=".55" filter="url(#softShadow)" transform="translate(1.8 2.2)"/>
-        <rect x="58" y="52" width="40" height="2.6" rx="1.3" fill="#1F2124"/>
-        <rect x="58" y="52.2" width="40" height=".7" rx=".35" fill="#8A8C8E" opacity=".55"/>
-        <polygon points="58,52.2 53.5,53.3 58,54.4" fill="#2A2C2F"/>
-        <rect x="86" y="52" width="1.2" height="2.6" fill="#651B32"/>
-      </g>
-      <!-- luz rasante -->
-      <rect width="109.75" height="79" fill="#F3E6CF" opacity=".08"/>
-      <polygon points="0,0 40,0 12,79 0,79" fill="#F6EAD4" opacity=".1" filter="url(#softer)"/>
-      <rect x="4" y="4" width="62" height="5.2" fill="#F5F0E8"/>
-      <text x="6" y="7.5" font-family="IBM Plex Mono" font-weight="500" font-size="2.05" letter-spacing=".12" fill="#171216">ESTUDO DE COMPOSIÇÃO · NÃO É FOTOGRAFIA</text>
-      <line x1="4" y1="72" x2="26" y2="62" stroke="#F5F0E8" stroke-width=".26" marker-end="url(#arw)" opacity=".8"/>
-      <text x="4" y="75.8" font-family="IBM Plex Mono" font-size="2" letter-spacing=".12" fill="#F5F0E8" opacity=".8">LUZ RASANTE · REVELA A TEXTURA DO PAPEL</text>
-      <rect width="109.75" height="79" filter="url(#fineGrain)" opacity=".9"/>
-    </svg>
+    <img src="assets/ref/referencia-clima-01.webp" alt="Referência de clima: mãos escrevendo em caderno sobre mesa azul, luz lateral" style="width:100%;height:100%;object-fit:cover;object-position:50% 55%;display:block">
+    <div style="position:absolute;left:4mm;top:4mm;background:var(--creme);padding:1.1mm 2mm;font-family:var(--f-mono);font-size:5.4pt;letter-spacing:.1em;line-height:1.45;color:var(--tinta)"><b style="color:var(--vinho);font-weight:500">REFERÊNCIA DE CLIMA · APROVADA</b><br>ENVIADA POR CAH · NÃO É FOTOGRAFIA DE CAH</div>
   </div>
-  <div class="cap capB"><b>B · MÃOS E ESCRITA</b>Zenital · 35 mm. A revisão é o assunto: riscos, círculos e notas reais — nunca encenadas.</div>
-  <div class="abs hand note-b">o método<br>aparece<br>no papel</div>
+  <div class="cap capB"><b>B · MÃOS E ESCRITA — REFERÊNCIA APROVADA</b>Superfície azul, luz lateral com sombra de folhagem, vinho e rosa em materiais reais, dourado só em objetos de uso (clipe, anel, caneta).</div>
 
   <!-- ===== FRAME C — Objeto (ESTUDO) ===== -->
   <div class="fr frC">
@@ -502,7 +459,7 @@
   </div>
   <div class="cap capD"><b>D · AMBIENTE HABITADO</b>35 mm. Mesa organizada, não encenada. Espaço negativo planejado para título.</div>
 
-  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.3 protótipo</span><span>As imagens desta página são estudos de composição e espaços reservados — nenhuma é fotografia real.</span></div>
+  <div class="abs mono foot"><span>Cah Cruz · Brand Book · v0.4 protótipo</span><span>Quadros A, C e D: estudos de composição e espaço reservado. Quadro B: referência de clima — nenhuma imagem é fotografia de Cah.</span></div>
 </section>
 
 <script>if(location.search.includes('grid'))document.documentElement.classList.add('gridview');</script>

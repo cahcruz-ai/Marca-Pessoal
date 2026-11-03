@@ -11,6 +11,7 @@
   --creme:#F5F0E8;         /* Creme Campo       — base de leitura, materialidade */
   --rosa:#C98F9A;          /* Rosa Antigo       — humanidade, intervenção (sobre azul/escuros) */
   --tinta:#171216;         /* Tinta             — legibilidade, texto */
+  --dourado:#B0894F;       /* Dourado Detalhe   — fios, selos, marcos, hot stamping (≤ 2% da área) */
   /* Tons derivados (funcionais) */
   --rosa-profundo:#A35F6C; /* intervenção manual sobre creme (contraste 4,2:1) */
   --creme-sombra:#E4DCCF;  /* fios, divisórias, campos secundários */

@@ -2,7 +2,9 @@
 
 > **v0.3:** Cah escolheu o azul **D · `#0F1F3B`** (Azul Governo, o mesmo do Cah Cruz OS) entre quatro opções. O `#183F7C` da v0.2 foi descartado por ser claro demais.
 
-**Versão 0.3 · Protótipo de direção · Novembro 2026 · Status: EM VALIDAÇÃO**
+> **v0.4:** dourado aprovado como cor de detalhe. **Direção fotográfica aprovada pela Cah**, tendo como referência de clima a imagem enviada por ela (`assets/ref/referencia-clima-01.webp`).
+
+**Versão 0.4 · Protótipo de direção · Novembro 2026 · Status: EM VALIDAÇÃO**
 
 > **v0.2:** a paleta foi substituída pela direção **Governo Vivo**, com o azul do ebook de referência, a pedido da Cah. A paleta v0.1 (petróleo/bordô) foi descartada.
 
@@ -76,13 +78,19 @@ Três linguagens formam **um único sistema**, cada uma com uma função fixa:
 | Creme sobre Vinho | **10,54 : 1** | chamadas, botão de ação principal (AAA) |
 | Creme sobre Azul | **14,47 : 1** | campos institucionais, capas (AAA) |
 | Rosa antigo sobre Azul | 6,16 : 1 | notas manuscritas, destaques (AA) |
+| Dourado sobre Azul | 5,11 : 1 | fios, selos, números de marco (nunca texto corrido) |
 | Rosa profundo sobre Creme | 4,20 : 1 | anotações sobre papel (AA para texto grande) |
 | Rosa antigo sobre Creme | 2,35 : 1 | **proibido para texto**; só superfícies e fios |
 | Vinho sobre Azul | 1,37 : 1 | **proibido para texto**; só justaposição de campos |
 
 **Regra para o Cah Cruz OS:** a cor nunca é o único sinal de um status. Pendente, em análise e concluído também levam rótulo de texto.
 
-**Em aberto: dourado.** A tela atual do Cah Cruz OS e o planner do vídeo usam um dourado (ocre/metálico). A proposta é **não** incluí-lo na paleta de tela e usá-lo apenas como **acabamento físico** (hot stamping pontual). Aguarda decisão.
+**Dourado Detalhe (aprovado na v0.4):** `#B0894F` (RGB 176 · 137 · 79). Foi amostrado da referência de clima (clipe e anel) e ajustado para leitura sobre o azul (5,11 : 1).
+- **Onde usar:** fios finos (≤ 0,5 pt), selos e marcos de jornada (como os selos do Cah Cruz OS), numeração de marco, pequenos ícones.
+- **No impresso:** hot stamping fosco ou relevo, com referência metálica tipo Pantone 872 C (validar com o fornecedor).
+- **Limite:** ≤ 2% da área.
+- **Proibido:** texto corrido, grandes áreas, degradês "luxo", dourado sobre creme para informação (2,83 : 1).
+- **Na fotografia:** dourado só em objetos reais de uso (clipe, anel, caneta), nunca como cenário de ostentação.
 
 ## 3. Sistema tipográfico (famílias reais e licenciadas)
 
@@ -153,11 +161,11 @@ Os quatro modelos de composição (abertura, conceitual, técnica e aplicação)
 - [x] Direção cromática: Governo Vivo com o azul do ebook (decidido pela Cah)
 - [x] Azul: opção D `#0F1F3B` (escolhido pela Cah)
 - [ ] Conferir o azul `#0F1F3B` em prova impressa
-- [ ] Dourado: só acabamento físico, ou também nas telas?
+- [x] Dourado como cor de detalhe (fios, selos, hot stamping; ≤ 2%)
 - [ ] Trio tipográfico Newsreader + IBM Plex + camada manual (§3)
 - [ ] Substituir Caveat pela sua caligrafia real (recomendado)
 - [ ] "Domínio Vivido" como nome de território (hoje marcado como hipótese)
 - [ ] Frase de tese: "A experiência fundamenta. O método estrutura. A identidade materializa."
-- [ ] Direção fotográfica "a autoridade em ação" (luz, temperatura, enquadramentos)
+- [x] Direção fotográfica "a autoridade em ação" (aprovada, com a referência de clima enviada)
 - [ ] Ensaio fotográfico real: data, local e fotógrafo (pré-requisito para a versão final)
 - [ ] Envio de referências visuais, se houver
