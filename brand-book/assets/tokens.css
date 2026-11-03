@@ -5,14 +5,13 @@
 @import url('fonts/fonts.css');
 
 :root{
-  /* Paleta núcleo v0.2 — "Governo Vivo" com o azul do ebook (proposta em validação) */
+  /* Paleta núcleo v0.3 — "Governo Vivo" com o Azul Governo #0F1F3B (azul escolhido pela Cah: opção D) */
   --vinho:#651B32;         /* Vinho Assinatura  — assinatura, ênfase editorial */
-  --azul:#183F7C;          /* Azul Ebook        — sistema, estrutura, institucional */
+  --azul:#0F1F3B;          /* Azul Governo      — sistema, estrutura, institucional */
   --creme:#F5F0E8;         /* Creme Campo       — base de leitura, materialidade */
   --rosa:#C98F9A;          /* Rosa Antigo       — humanidade, intervenção (sobre azul/escuros) */
   --tinta:#171216;         /* Tinta             — legibilidade, texto */
   /* Tons derivados (funcionais) */
-  --azul-noite:#0F2140;    /* interfaces, fundos profundos */
   --rosa-profundo:#A35F6C; /* intervenção manual sobre creme (contraste 4,2:1) */
   --creme-sombra:#E4DCCF;  /* fios, divisórias, campos secundários */
 

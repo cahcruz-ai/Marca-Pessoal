@@ -1,6 +1,8 @@
 # Cah Cruz — Brand Book · Etapa 1: Definição do Sistema
 
-**Versão 0.2 · Protótipo de direção · Novembro 2026 · Status: EM VALIDAÇÃO**
+> **v0.3:** Cah escolheu o azul **D · `#0F1F3B`** (Azul Governo, o mesmo do Cah Cruz OS) entre quatro opções. O `#183F7C` da v0.2 foi descartado por ser claro demais.
+
+**Versão 0.3 · Protótipo de direção · Novembro 2026 · Status: EM VALIDAÇÃO**
 
 > **v0.2:** a paleta foi substituída pela direção **Governo Vivo**, com o azul do ebook de referência, a pedido da Cah. A paleta v0.1 (petróleo/bordô) foi descartada.
 
@@ -49,20 +51,17 @@ Três linguagens formam **um único sistema**, cada uma com uma função fixa:
 
 **Pedido da Cah:** usar a direção Governo Vivo, mas trocando o azul pelo azul da capa do ebook.
 
-**Interpretação:** a direção original tinha dois azuis, Azul governo `#1F3A68` e Cobalto `#325FA2`. O azul do ebook (amostra da foto: `#13376B`, mediana de 6.558 px da capa) ficou entre os dois. Por isso substituí **os dois** por um único azul, e a paleta ganhou foco.
-
-**Ajuste no azul:** a proposta oficial é `#183F7C`, um pouco mais luminosa que a amostra, para compensar a sombra da fotografia. A cor final deve ser conferida contra o objeto impresso.
+**Decisão (v0.3):** a v0.2 usava `#183F7C`, claro demais. Na prancha de escolha (`paleta-azuis.html`), a Cah escolheu **D · `#0F1F3B`**, o azul que a barra lateral do Cah Cruz OS já usa. Assim, marca e plataforma compartilham o mesmo azul.
 
 | Nome | HEX | RGB | CMYK referencial* | Função | Área |
 |---|---|---|---|---|---|
 | **Vinho** | `#651B32` | 101 · 27 · 50 | ≈ 30 · 95 · 60 · 40 | assinatura, ênfase, ação principal | 8% |
-| **Azul Ebook** | `#183F7C` | 24 · 63 · 124 | ≈ 100 · 80 · 15 · 5 | sistema, estrutura, institucional | 25% |
+| **Azul Governo** ✔ | `#0F1F3B` | 15 · 31 · 59 | ≈ 100 · 85 · 40 · 50 | sistema, estrutura, institucional | 25% |
 | **Creme** | `#F5F0E8` | 245 · 240 · 232 | ≈ 3 · 4 · 8 · 0 | campo, leitura, papel | 50% |
 | **Rosa antigo** | `#C98F9A` | 201 · 143 · 154 | ≈ 15 · 50 · 25 · 0 | humanidade, intervenção (sobre azul ou fundos escuros) | 5% |
 | **Tinta** | `#171216` | 23 · 18 · 22 | ≈ 70 · 70 · 60 · 85 | legibilidade, texto | 12% |
 
 **Tons derivados (funcionais):**
-- Azul noite `#0F2140`: interfaces e fundos profundos.
 - Rosa profundo `#A35F6C`: anotação manuscrita sobre o creme.
 - Creme sombra `#E4DCCF`: fios e divisórias.
 
@@ -73,12 +72,13 @@ Três linguagens formam **um único sistema**, cada uma com uma função fixa:
 | Combinação | Razão | Uso |
 |---|---|---|
 | Tinta sobre Creme | **16,32 : 1** | texto corrido (AAA) |
+| Tinta sobre Azul | 1,13 : 1 | **proibido**: azul e tinta não se sobrepõem |
 | Creme sobre Vinho | **10,54 : 1** | chamadas, botão de ação principal (AAA) |
-| Creme sobre Azul | **9,07 : 1** | campos institucionais, capas (AAA) |
-| Rosa antigo sobre Azul | 3,86 : 1 | só notas manuscritas e títulos ≥ 18 pt |
+| Creme sobre Azul | **14,47 : 1** | campos institucionais, capas (AAA) |
+| Rosa antigo sobre Azul | 6,16 : 1 | notas manuscritas, destaques (AA) |
 | Rosa profundo sobre Creme | 4,20 : 1 | anotações sobre papel (AA para texto grande) |
 | Rosa antigo sobre Creme | 2,35 : 1 | **proibido para texto**; só superfícies e fios |
-| Vinho sobre Azul | 1,16 : 1 | **proibido para texto**; só justaposição de campos |
+| Vinho sobre Azul | 1,37 : 1 | **proibido para texto**; só justaposição de campos |
 
 **Regra para o Cah Cruz OS:** a cor nunca é o único sinal de um status. Pendente, em análise e concluído também levam rótulo de texto.
 
@@ -151,7 +151,8 @@ Os quatro modelos de composição (abertura, conceitual, técnica e aplicação)
 
 - [ ] Direção geral da capa: azul e creme, nome monumental que atravessa os dois campos
 - [x] Direção cromática: Governo Vivo com o azul do ebook (decidido pela Cah)
-- [ ] Conferir o azul `#183F7C` contra a peça impressa
+- [x] Azul: opção D `#0F1F3B` (escolhido pela Cah)
+- [ ] Conferir o azul `#0F1F3B` em prova impressa
 - [ ] Dourado: só acabamento físico, ou também nas telas?
 - [ ] Trio tipográfico Newsreader + IBM Plex + camada manual (§3)
 - [ ] Substituir Caveat pela sua caligrafia real (recomendado)
