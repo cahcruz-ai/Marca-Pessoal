@@ -19,7 +19,7 @@
   --azul-12: rgba(15, 31, 59, .12);
   --madeira: #8A6446;
   --cereja: #7A1E36;
-  --dourado: #B0894F;
+  --dourado: #BC9A5E;
 
   --f-display: "New Spirit", "Fraunces", Georgia, serif;
   --f-text: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -70,7 +70,7 @@ a { color: inherit; }
 .photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 60% 30%; }
 .photo::after { /* fita adesiva */
   content: ""; position: absolute; top: -10px; left: 50%; width: 64px; height: 20px; translate: -50% 0; rotate: 4deg;
-  background: rgba(176, 137, 79, .35); backdrop-filter: blur(1px);
+  background: rgba(188, 154, 94, .35); backdrop-filter: blur(1px);
 }
 
 .intro { flex: 1 1 0; min-width: 0; padding-bottom: 6px; }
