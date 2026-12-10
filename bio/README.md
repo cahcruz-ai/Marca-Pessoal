@@ -25,3 +25,8 @@ basta adicionar os `@font-face` em `assets/bio.css` — os nomes já estão no t
 
 `assets/img/cah.jpg` — escolhida entre as fotos enviadas no Drive. Para trocar, substitua o arquivo
 mantendo o nome (formato vertical).
+
+## Versão em arquivo único
+
+`cah-cruz-bio.html` é a mesma página com CSS, fontes e foto embutidos num só arquivo
+(abre sozinho, sem a pasta `assets/`). Ao editar a página, edite `index.html` e gere esta versão de novo.
